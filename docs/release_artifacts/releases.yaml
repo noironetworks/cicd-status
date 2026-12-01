@@ -11426,48 +11426,43 @@ releases:
       tag: 6.1.1.8.dev41
     container_images:
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve-base.txt
+      - cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 52
-          L: 113
-          M: 233
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
-        severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-buildlog.txt
-      build-time: 2026-11-30 00:06:26 PST
+      build-time: 2026-12-01 01:37:31 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/28ebe18536401a181c921a2ad8f2d7e64774374a
-        sha: 28ebe18536401a181c921a2ad8f2d7e64774374a
-      cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/1882c343b826ec5fcf1c9a0be7af7388e2692a0b
+        sha: 1882c343b826ec5fcf1c9a0be7af7388e2692a0b
+      cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.1.8.81c2369.z/images/sha256-ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433?context=explore
-        sha: ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.1.8.81c2369.z/images/sha256-3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320?context=explore
+        sha: 3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320
         tag: 6.1.1.8.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.1.8.81c2369.113026.115/images/sha256-ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433?context=explore
-        sha: ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433
-        tag: 6.1.1.8.81c2369.113026.115
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.1.8.81c2369.120126.119/images/sha256-3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320?context=explore
+        sha: 3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320
+        tag: 6.1.1.8.81c2369.120126.119
       name: aci-containers-host
       quay:
       - link: https://quay.io/noiro/aci-containers-host:6.1.1.8.81c2369.z
-        sha: ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433
+        sha: 3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320
         tag: 6.1.1.8.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-host:6.1.1.8.81c2369.113026.115
-        sha: ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433
-        tag: 6.1.1.8.81c2369.113026.115
+      - link: https://quay.io/noiro/aci-containers-host:6.1.1.8.81c2369.120126.119
+        sha: 3af1eb66913c07788e47f76038ac53205d225beec825bad814bfad5abac95320
+        tag: 6.1.1.8.81c2369.120126.119
       sbom: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-sbom.txt
       severity:
-      - C: 0
-        H: 18
-        L: 120
-        M: 236
-        U: 10
-      severity_link: https://quay.io/repository/noiro/aci-containers-host/manifest/sha256:ec3f6c9d4f3e437f05ed07f8a0ab218b705a06a6854d5dbd771a8eb9b5766433?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 20
+        L: 140
+        M: 242
+        U: 0
+      severity_type: grype
     - base-image:
       - base_cve_error: ''
         cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-cve-base.txt
@@ -11807,7 +11802,7 @@ releases:
         U: 0
       severity_link: https://quay.io/repository/noiro/opflex/manifest/sha256:ba4b99d2b07b7584b4040efd3162364f047b8dc5a099b5ba604e0ccc0705d58d?tab=vulnerabilities
       severity_type: quay
-    last_updated: 2026-11-30 00:17:18 PST
+    last_updated: 2026-12-01 01:37:31 PST
     release_name: 6.1.1.8.z
   - acc_provision: []
     container_images: []
