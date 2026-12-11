@@ -11578,48 +11578,43 @@ releases:
         U: 9
       severity_type: grype
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve-base.txt
+      - cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 52
-          L: 113
-          M: 233
+          H: 0
+          L: 91
+          M: 55
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
-        severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: 969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
       build-logs: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-buildlog.txt
-      build-time: 2026-12-11 04:46:26 PST
+      build-time: 2026-12-11 06:11:40 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/a647734a02b64419180254c59e5fa9ea620e3605
-        sha: a647734a02b64419180254c59e5fa9ea620e3605
-      cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/c604b02d8398c8fadb7649f39d3d6c2cfa1d144d
+        sha: c604b02d8398c8fadb7649f39d3d6c2cfa1d144d
+      cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.1.8.81c2369.z/images/sha256-9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97?context=explore
-        sha: 9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97
+      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.1.8.81c2369.z/images/sha256-6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb?context=explore
+        sha: 6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb
         tag: 6.1.1.8.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.1.8.81c2369.121126.133/images/sha256-9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97?context=explore
-        sha: 9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97
-        tag: 6.1.1.8.81c2369.121126.133
+      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.1.8.81c2369.121126.137/images/sha256-6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb?context=explore
+        sha: 6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb
+        tag: 6.1.1.8.81c2369.121126.137
       name: openvswitch
       quay:
       - link: https://quay.io/noiro/openvswitch:6.1.1.8.81c2369.z
-        sha: 9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97
+        sha: 6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb
         tag: 6.1.1.8.81c2369.z
-      - link: https://quay.io/noiro/openvswitch:6.1.1.8.81c2369.121126.133
-        sha: 9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97
-        tag: 6.1.1.8.81c2369.121126.133
+      - link: https://quay.io/noiro/openvswitch:6.1.1.8.81c2369.121126.137
+        sha: 6c72029f4aa0a5ea10f2b430a02427f52100983f1892a860db050ccdc6abd3eb
+        tag: 6.1.1.8.81c2369.121126.137
       sbom: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-sbom.txt
       severity:
       - C: 0
-        H: 21
-        L: 230
-        M: 240
-        U: 1
-      severity_link: https://quay.io/repository/noiro/openvswitch/manifest/sha256:9d59f4216ef47f66e794c197f9e430cf6d0118abfe8d69830486389ea861de97?tab=vulnerabilities
-      severity_type: quay
+        H: 6
+        L: 256
+        M: 193
+        U: 6
+      severity_type: grype
     - base-image:
       - base_cve_error: ''
         cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-cve-base.txt
@@ -11792,7 +11787,7 @@ releases:
         U: 0
       severity_link: https://quay.io/repository/noiro/opflex/manifest/sha256:ba4b99d2b07b7584b4040efd3162364f047b8dc5a099b5ba604e0ccc0705d58d?tab=vulnerabilities
       severity_type: quay
-    last_updated: 2026-12-11 06:10:19 PST
+    last_updated: 2026-12-11 06:11:40 PST
     release_name: 6.1.1.8.z
   - acc_provision: []
     container_images: []
