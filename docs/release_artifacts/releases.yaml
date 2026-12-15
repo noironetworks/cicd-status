@@ -10673,7 +10673,7 @@ releases:
         H: 42
         L: 132
         M: 279
-        U: 49
+        U: 56
       severity_link: https://quay.io/repository/noiro/aci-containers-host/manifest/sha256:cedf55032a8760b4f9b67c6e18e0a934493281975c7c22fe963776a6bc7b382f?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10716,7 +10716,7 @@ releases:
         H: 43
         L: 237
         M: 276
-        U: 46
+        U: 53
       severity_link: https://quay.io/repository/noiro/aci-containers-controller/manifest/sha256:0372150c1cecb292086262b04f7e06021d5f567becc5c17a3b12992e88afcd1f?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10759,7 +10759,7 @@ releases:
         H: 43
         L: 236
         M: 277
-        U: 62
+        U: 69
       severity_link: https://quay.io/repository/noiro/cnideploy/manifest/sha256:db9cc7736b0f3ee6cf8167c28079c1321c9915be22cb6243b1bfaf116b3163c9?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10802,7 +10802,7 @@ releases:
         H: 43
         L: 236
         M: 275
-        U: 44
+        U: 51
       severity_link: https://quay.io/repository/noiro/aci-containers-operator/manifest/sha256:371b48e89bb74119dd4795eaa6a40243fae412765d9733b7bc8c8bca17b7c232?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10845,7 +10845,7 @@ releases:
         H: 43
         L: 241
         M: 280
-        U: 28
+        U: 33
       severity_link: https://quay.io/repository/noiro/openvswitch/manifest/sha256:98dec964df2fc96720ec1ae1e90c7e664b2837a779d61d3774f058bf08fbbb91?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10888,7 +10888,7 @@ releases:
         H: 43
         L: 236
         M: 275
-        U: 42
+        U: 49
       severity_link: https://quay.io/repository/noiro/aci-containers-webhook/manifest/sha256:326ea1b9b9978e5ef9c36b9f99d567f1b43760202986b9482483a0c7cac091b6?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10931,7 +10931,7 @@ releases:
         H: 43
         L: 236
         M: 275
-        U: 42
+        U: 49
       severity_link: https://quay.io/repository/noiro/aci-containers-certmanager/manifest/sha256:5b0c2eaa144f47ce341eeef230dd57f8071bdf5b64628e9cb737bf236bd38110?tab=vulnerabilities
       severity_type: quay
     - base-image:
@@ -10974,7 +10974,7 @@ releases:
         H: 42
         L: 132
         M: 279
-        U: 49
+        U: 56
       severity_link: https://quay.io/repository/noiro/aci-containers-host-ovscni/manifest/sha256:bb4a8b3b2452ff7f70c51d77db5ec8c2fb3bf2730fb2df43e3973c01bca41f4a?tab=vulnerabilities
       severity_type: quay
     last_updated: 2026-08-20 10:08:02 PDT
@@ -11426,20 +11426,24 @@ releases:
       tag: 6.1.1.8.dev78
     container_images:
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 52
+          L: 113
+          M: 233
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_type: quay
+        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:38:25 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.1.8.81c2369.z/images/sha256-740116d606017e9f7e7e5ce149fc091648722e4309106f5208779967b353a424?context=explore
         sha: 740116d606017e9f7e7e5ce149fc091648722e4309106f5208779967b353a424
@@ -11457,27 +11461,32 @@ releases:
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-sbom.txt
       severity:
-      - C: 1
+      - C: 0
         H: 18
-        L: 163
-        M: 233
-        U: 7
-      severity_type: grype
+        L: 120
+        M: 236
+        U: 17
+      severity_link: https://quay.io/repository/noiro/aci-containers-host/manifest/sha256:740116d606017e9f7e7e5ce149fc091648722e4309106f5208779967b353a424?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 92
+          L: 325
+          M: 430
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_type: quay
+        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:40:22 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/aci-containers-controller/6.1.1.8.81c2369.z/images/sha256-cea4a30b33e9ce49b613449dfc63409023f3f94a7b1c524d079c7d2501f0e4c3?context=explore
         sha: cea4a30b33e9ce49b613449dfc63409023f3f94a7b1c524d079c7d2501f0e4c3
@@ -11495,27 +11504,32 @@ releases:
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-sbom.txt
       severity:
-      - C: 1
-        H: 10
-        L: 297
-        M: 207
-        U: 8
-      severity_type: grype
+      - C: 0
+        H: 20
+        L: 225
+        M: 234
+        U: 17
+      severity_link: https://quay.io/repository/noiro/aci-containers-controller/manifest/sha256:cea4a30b33e9ce49b613449dfc63409023f3f94a7b1c524d079c7d2501f0e4c3?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 92
+          L: 325
+          M: 430
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_type: quay
+        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
       build-logs: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:42:06 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/cnideploy/6.1.1.8.81c2369.z/images/sha256-f2ac65119d0f22815a86f0d7f263cd6d5251601d7ae17e1ce7df987f9f447d4f?context=explore
         sha: f2ac65119d0f22815a86f0d7f263cd6d5251601d7ae17e1ce7df987f9f447d4f
@@ -11533,27 +11547,32 @@ releases:
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-sbom.txt
       severity:
-      - C: 3
-        H: 40
-        L: 298
-        M: 233
-        U: 8
-      severity_type: grype
+      - C: 0
+        H: 20
+        L: 225
+        M: 235
+        U: 69
+      severity_link: https://quay.io/repository/noiro/cnideploy/manifest/sha256:f2ac65119d0f22815a86f0d7f263cd6d5251601d7ae17e1ce7df987f9f447d4f?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 92
+          L: 325
+          M: 430
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_type: quay
+        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:43:38 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-quay-cve.txt
+      cve_error: Scanning Queued in Quay
       docker:
       - link: https://hub.docker.com/layers/noiro/aci-containers-operator/6.1.1.8.81c2369.z/images/sha256-8f0a5c2910d3b66ba6c9aac35f86ec13e5a59dc4f08e400638af35ef5b2e8ff3?context=explore
         sha: 8f0a5c2910d3b66ba6c9aac35f86ec13e5a59dc4f08e400638af35ef5b2e8ff3
@@ -11570,28 +11589,28 @@ releases:
         sha: 8f0a5c2910d3b66ba6c9aac35f86ec13e5a59dc4f08e400638af35ef5b2e8ff3
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-sbom.txt
-      severity:
-      - C: 1
-        H: 10
-        L: 297
-        M: 207
-        U: 8
-      severity_type: grype
+      severity: []
+      severity_link: https://quay.io/repository/noiro/aci-containers-operator/manifest/sha256:8f0a5c2910d3b66ba6c9aac35f86ec13e5a59dc4f08e400638af35ef5b2e8ff3?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 0
-          L: 111
-          M: 77
+          H: 52
+          L: 113
+          M: 233
           U: 0
-        sha: 1d62b1883cb801db5602de69e125bc565651709dd454556f13a722b731445820
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_type: quay
+        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
       build-logs: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:45:16 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.1.8.81c2369.z/images/sha256-bc15986bc34fea79206b13eef8c199772f3b69b14a970c1b8bd4f8ad23d3de29?context=explore
         sha: bc15986bc34fea79206b13eef8c199772f3b69b14a970c1b8bd4f8ad23d3de29
@@ -11610,26 +11629,31 @@ releases:
       sbom: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-sbom.txt
       severity:
       - C: 0
-        H: 5
-        L: 276
-        M: 224
-        U: 5
-      severity_type: grype
+        H: 21
+        L: 230
+        M: 240
+        U: 6
+      severity_link: https://quay.io/repository/noiro/openvswitch/manifest/sha256:bc15986bc34fea79206b13eef8c199772f3b69b14a970c1b8bd4f8ad23d3de29?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 92
+          L: 325
+          M: 430
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_type: quay
+        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:46:47 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/aci-containers-webhook/6.1.1.8.81c2369.z/images/sha256-ec7adff676fde4317ad75a9f1acd8759c174469d40d088b6ab0828ffef32d985?context=explore
         sha: ec7adff676fde4317ad75a9f1acd8759c174469d40d088b6ab0828ffef32d985
@@ -11647,27 +11671,32 @@ releases:
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-sbom.txt
       severity:
-      - C: 1
-        H: 10
-        L: 296
-        M: 207
-        U: 8
-      severity_type: grype
+      - C: 0
+        H: 20
+        L: 225
+        M: 234
+        U: 15
+      severity_link: https://quay.io/repository/noiro/aci-containers-webhook/manifest/sha256:ec7adff676fde4317ad75a9f1acd8759c174469d40d088b6ab0828ffef32d985?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 296
-          M: 205
-          U: 1
-        sha: 27cd4d7a9fb967d498008b5d1691b4d867d2c391d5e1a55bdfd36c8b3164a83b
+          H: 92
+          L: 325
+          M: 430
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_type: quay
+        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:48:17 PST
       commit:
       - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
         sha: 7736349ea7a81105250cd73721207ec5511ed1aa
-      cve: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-cve.txt
+      cve: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
       - link: https://hub.docker.com/layers/noiro/aci-containers-certmanager/6.1.1.8.81c2369.z/images/sha256-9e5dc37eae51efc779fdb79ab24f9ae975ca74c46f48bcaacecf6ee39d800574?context=explore
         sha: 9e5dc37eae51efc779fdb79ab24f9ae975ca74c46f48bcaacecf6ee39d800574
@@ -11685,50 +11714,56 @@ releases:
         tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-sbom.txt
       severity:
-      - C: 1
-        H: 10
-        L: 296
-        M: 207
-        U: 8
-      severity_type: grype
+      - C: 0
+        H: 20
+        L: 225
+        M: 234
+        U: 15
+      severity_link: https://quay.io/repository/noiro/aci-containers-certmanager/manifest/sha256:9e5dc37eae51efc779fdb79ab24f9ae975ca74c46f48bcaacecf6ee39d800574?tab=vulnerabilities
+      severity_type: quay
     - base-image:
-      - cve: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-cve-base.txt
+      - base_cve_error: ''
+        cve: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 5
-          L: 276
-          M: 186
-          U: 1
-        sha: 74ca8632a1b3464c19ba51a1c3570c6fc0f44e2559c4a2509ac6eec8e6a9c160
+          H: 52
+          L: 113
+          M: 233
+          U: 0
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_type: quay
+        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-buildlog.txt
-      build-time: 2026-12-14 22:48:32 PST
+      build-time: 2026-12-14 23:50:05 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/8c694685ef8057e97c54578a2854099a9c11f07b
-        sha: 8c694685ef8057e97c54578a2854099a9c11f07b
-      cve: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-cve.txt
+      - link: https://github.com/noironetworks/aci-containers/commit/7736349ea7a81105250cd73721207ec5511ed1aa
+        sha: 7736349ea7a81105250cd73721207ec5511ed1aa
+      cve: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-quay-cve.txt
+      cve_error: ''
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.1.8.81c2369.z/images/sha256-217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451?context=explore
-        sha: 217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.1.8.81c2369.z/images/sha256-13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e?context=explore
+        sha: 13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e
         tag: 6.1.1.8.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.1.8.81c2369.121526.141/images/sha256-217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451?context=explore
-        sha: 217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451
-        tag: 6.1.1.8.81c2369.121526.141
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.1.8.81c2369.121526.145/images/sha256-13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e?context=explore
+        sha: 13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e
+        tag: 6.1.1.8.81c2369.121526.145
       name: aci-containers-host-ovscni
       quay:
       - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.1.8.81c2369.z
-        sha: 217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451
+        sha: 13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e
         tag: 6.1.1.8.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.1.8.81c2369.121526.141
-        sha: 217db66bfb8db723b525de5140cc45a2aa939b79daa1e3a9a12ec44221ede451
-        tag: 6.1.1.8.81c2369.121526.141
+      - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.1.8.81c2369.121526.145
+        sha: 13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e
+        tag: 6.1.1.8.81c2369.121526.145
       sbom: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-sbom.txt
       severity:
-      - C: 1
+      - C: 0
         H: 18
-        L: 143
-        M: 214
-        U: 7
-      severity_type: grype
+        L: 120
+        M: 236
+        U: 17
+      severity_link: https://quay.io/repository/noiro/aci-containers-host-ovscni/manifest/sha256:13e2e979432b229e22d640cd1f1750b319f86cecba41fe21e195e4eeb6e7f81e?tab=vulnerabilities
+      severity_type: quay
     - base-image:
       - base_cve_error: ''
         cve: release_artifacts/6.1.1.8/z/opflex/6.1.1.8-cve-base.txt
@@ -11772,7 +11807,7 @@ releases:
         U: 0
       severity_link: https://quay.io/repository/noiro/opflex/manifest/sha256:ba4b99d2b07b7584b4040efd3162364f047b8dc5a099b5ba604e0ccc0705d58d?tab=vulnerabilities
       severity_type: quay
-    last_updated: 2026-12-14 23:48:17 PST
+    last_updated: 2026-12-14 23:50:05 PST
     release_name: 6.1.1.8.z
   - acc_provision: []
     container_images: []
