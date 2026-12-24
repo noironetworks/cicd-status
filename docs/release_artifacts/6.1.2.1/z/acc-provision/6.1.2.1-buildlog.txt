@@ -1,506 +1,60 @@
-travis_fold:start:worker_info[0K[33;1mWorker information[0m
-hostname: ea20f212-158a-4337-adc3-b4689e3190e2@1.worker-com-657c759868-nhnsv.gce-production-1
-version: deploy_2025.08.20.CI.1 https://github.com/travis-ci/worker/tree/70d52e32e4e4cfdcfeda8e5e475406670be2589f
-instance: travis-job-9fee9c51-b9de-4daa-beb1-19739a273281 travis-ci-ubuntu-2204-1761745415-2d890300-dirty (via amqp)
-startup: 5.654861368s
-travis_fold:end:worker_info[0Ktravis_time:start:0a064640[0Ktravis_time:end:0a064640:start=1788501897259421577,finish=1788501897698638965,duration=439217388,event=no_world_writable_dirs[0Ktravis_time:start:07576e10[0Ktravis_time:end:07576e10:start=1788501897702417618,finish=1788501897706551178,duration=4133560,event=setup_filter[0Ktravis_time:start:060c00c0[0Ktravis_time:end:060c00c0:start=1788501897711455803,finish=1788501897721919574,duration=10463771,event=agent[0Ktravis_time:start:00dcc8c8[0Ktravis_time:end:00dcc8c8:start=1788501897725284696,finish=1788501897727959972,duration=2675276,event=check_unsupported[0Ktravis_time:start:02447e6a[0Ktravis_fold:start:system_info[0K[33;1mBuild system information[0m
-Build language: python
-Build dist: jammy
-Build id: 278764590
-Job id: 640660082
-Runtime kernel version: 6.8.0-1042-gcp
-VM: default
-travis-build version: 8b5a7f5f
-[34m[1mBuild image provisioning date and time[0m
-Wed Oct 29 02:02:41 PM UTC 2025
-[34m[1mOperating System Details[0m
-Distributor ID:	Ubuntu
-Description:	Ubuntu 22.04.5 LTS
-Release:	22.04
-Codename:	jammy
-[34m[1mSystemd Version[0m
-systemd 249 (249.11-0ubuntu3.17)
-[34m[1mCookbooks Version[0m
-b08f983 https://github.com/travis-ci/travis-cookbooks/tree/b08f983
-[34m[1mgit version[0m
-git version 2.51.1
-[34m[1mbash version[0m
-GNU bash, version 5.1.16(1)-release (x86_64-pc-linux-gnu)
-[34m[1mgcc version[0m
-gcc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
-[34m[1mdocker version[0m
-Client:
- Version:           28.2.2
- API version:       1.50
- Go version:        go1.23.1
- Git commit:        28.2.2-0ubuntu1~22.04.1
- Built:             Wed Sep 10 14:50:16 2025
- OS/Arch:           linux/amd64
- Context:           default
-
-Server:
- Engine:
-  Version:          28.2.2
-  API version:      1.50 (minimum version 1.24)
-  Go version:       go1.23.1
-  Git commit:       28.2.2-0ubuntu1~22.04.1
-  Built:            Wed Sep 10 14:50:16 2025
-  OS/Arch:          linux/amd64
-  Experimental:     false
- containerd:
-  Version:          1.7.28
-  GitCommit:        
- runc:
-  Version:          1.3.0-0ubuntu2~22.04.1
-  GitCommit:        
- docker-init:
-  Version:          0.19.0
-  GitCommit:        
-[34m[1mclang version[0m
-clang version 18.1.8
-[34m[1mjq version[0m
-jq-1.7.1
-[34m[1mbats version[0m
-Bats 1.12.0
-[34m[1mshellcheck version[0m
-0.11.0
-[34m[1mshfmt version[0m
-v3.12.0
-[34m[1mccache version[0m
-4.5.1
-[34m[1mcmake version[0m
-cmake version 4.1.2
-[34m[1mheroku version[0m
-heroku/10.14.0 linux-x64 node-v20.19.5
-[34m[1mimagemagick version[0m
-Version: ImageMagick 6.9.11-60 Q16 x86_64 2021-01-25 https://imagemagick.org
-[34m[1mmd5deep version[0m
-4.4
-[34m[1mmercurial version[0m
-version 7.0.3
-[34m[1mmysql version[0m
-mysql  Ver 8.0.43-0ubuntu0.22.04.2 for Linux on x86_64 ((Ubuntu))
-[34m[1mopenssl version[0m
-OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.0.2 15 Mar 2022)
-[34m[1mpacker version[0m
-Packer v1.14.2
-[34m[1mpostgresql client version[0m
-psql (PostgreSQL) 14.19 (Ubuntu 14.19-1.pgdg22.04+1)
-[34m[1mragel version[0m
-Ragel State Machine Compiler version 6.10 March 2017
-[34m[1msudo version[0m
-1.9.9
-[34m[1mgzip version[0m
-gzip 1.10
-[34m[1mzip version[0m
-Zip 3.0
-[34m[1mvim version[0m
-VIM - Vi IMproved 8.2 (2019 Dec 12, compiled Apr 02 2025 12:39:01)
-[34m[1miptables version[0m
-iptables v1.8.7 (nf_tables)
-[34m[1mcurl version[0m
-curl 7.81.0 (x86_64-pc-linux-gnu) libcurl/7.81.0 OpenSSL/3.0.2 zlib/1.2.11 brotli/1.0.9 zstd/1.4.8 libidn2/2.3.2 libpsl/0.21.0 (+libidn2/2.3.2) libssh/0.9.6/openssl/zlib nghttp2/1.43.0 librtmp/2.3 OpenLDAP/2.5.19
-[34m[1mwget version[0m
-GNU Wget 1.21.2 built on linux-gnu.
-[34m[1mrsync version[0m
-rsync  version 3.2.7  protocol version 31
-[34m[1mgo version[0m
-go version go1.25.3 linux/amd64
-[34m[1mnvm version[0m
-0.40.3
-[34m[1mperlbrew version[0m
-/home/travis/perl5/perlbrew/bin/perlbrew  - App::perlbrew/0.95
-[34m[1mphpenv version[0m
-rbenv 1.3.2
-[34m[1mrvm version[0m
-rvm 1.29.12 (latest) by Michal Papis, Piotr Kuczynski, Wayne E. Seguin [https://rvm.io]
-[34m[1mdefault ruby version[0m
-ruby 3.3.10 (2025-10-23 revision 343ea05002) [x86_64-linux]
-[34m[1mdefault python version[0m
-Python 3.10.19
-[34m[1mElasticSearch version[0m
-9.1.0
-[34m[1mInstalled Firefox version[0m
-firefox 144.0
-[34m[1mMongoDB version[0m
-MongoDB 8.2.1
-[34m[1mRedis version[0m
-redis-server 8.2.2
-[34m[1mPre-installed Go versions[0m
-go version go1.25.3 linux/amd64
-[34m[1mant version[0m
-Apache Ant(TM) version 1.10.12 compiled on January 17 1970
-[34m[1mmvn version[0m
-Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
-[34m[1mgradle version[0m
-Gradle 9.1.0!
-[34m[1mlein version[0m
-Leiningen 2.12.0 on Java 11.0.28 OpenJDK 64-Bit Server VM
-[34m[1mPre-installed Node.js versions[0m
-v10.24.1
-v12.22.12
-v14.21.3
-v16.20.2
-v18.20
-v18.20.3
-v18.20.8
-v20.19.5
-v22.21.1
-v24.11.0
-v4.9.1
-v6.17.1
-v8.17.0
-[34m[1mphpenv versions[0m
-  system
-  8.3
-* 8.3.27 (set by /home/travis/.phpenv/version)
-  hhvm-stable
-  hhvm
-[34m[1mcomposer --version[0m
-Composer version 2.8.12 2025-09-19 13:41:59
-[34m[1mPre-installed Ruby versions[0m
-ruby-2.7.8
-ruby-3.3.10
-[34m[1melixirs[0m
-=* elixir-1.19.1
-travis_fold:end:system_info[0K
-travis_time:end:02447e6a:start=1788501897731378662,finish=1788501897739494923,duration=8116261,event=show_system_info[0Ktravis_time:start:075262dd[0Ktravis_time:end:075262dd:start=1788501897743999360,finish=1788501897775472825,duration=31473465,event=rm_riak_source[0Ktravis_time:start:10409948[0Ktravis_time:end:10409948:start=1788501897783474061,finish=1788501897795056224,duration=11582163,event=fix_rwky_redis[0Ktravis_time:start:0b1d88b2[0Ktravis_time:end:0b1d88b2:start=1788501897803268383,finish=1788501898804062338,duration=1000793955,event=wait_for_network[0Ktravis_time:start:09874d77[0Ktravis_time:end:09874d77:start=1788501898808591139,finish=1788501900473670496,duration=1665079357,event=update_apt_keys[0Ktravis_time:start:015215e2[0Ktravis_time:end:015215e2:start=1788501900478232356,finish=1788501900547903321,duration=69670965,event=fix_hhvm_source[0Ktravis_time:start:19170ba2[0Ktravis_time:end:19170ba2:start=1788501900551874263,finish=1788501900554749445,duration=2875182,event=update_mongo_arch[0Ktravis_time:start:1048ecf7[0Ktravis_time:end:1048ecf7:start=1788501900558097682,finish=1788501900597697195,duration=39599513,event=fix_sudo_enabled_trusty[0Ktravis_time:start:0f164f69[0Ktravis_time:end:0f164f69:start=1788501900603078760,finish=1788501900605941061,duration=2862301,event=update_glibc[0Ktravis_time:start:02a45a80[0Ktravis_time:end:02a45a80:start=1788501900609855270,finish=1788501900620510103,duration=10654833,event=clean_up_path[0Ktravis_time:start:05fe09f2[0Ktravis_time:end:05fe09f2:start=1788501900624093638,finish=1788501900641886535,duration=17792897,event=fix_resolv_conf[0Ktravis_time:start:0840c000[0Ktravis_time:end:0840c000:start=1788501900646789296,finish=1788501900667873875,duration=21084579,event=fix_etc_hosts[0Ktravis_time:start:1bcc6a6e[0Ktravis_time:end:1bcc6a6e:start=1788501900672848654,finish=1788501900682923074,duration=10074420,event=fix_mvn_settings_xml[0Ktravis_time:start:06858920[0Ktravis_time:end:06858920:start=1788501900686868018,finish=1788501900704076778,duration=17208760,event=no_ipv6_localhost[0Ktravis_time:start:012e657d[0Ktravis_time:end:012e657d:start=1788501900708948425,finish=1788501900711937950,duration=2989525,event=fix_etc_mavenrc[0Ktravis_time:start:24e3524e[0KOK
-travis_time:end:24e3524e:start=1788501900716374437,finish=1788501901085383585,duration=369009148,event=fix_perforce_key[0Ktravis_time:start:0675f376[0Ktravis_time:end:0675f376:start=1788501901089796380,finish=1788501901093421144,duration=3624764,event=fix_wwdr_certificate[0Ktravis_time:start:09ed8ed4[0Ktravis_time:end:09ed8ed4:start=1788501901097762665,finish=1788501901162011662,duration=64248997,event=put_localhost_first[0Ktravis_time:start:0ae6f648[0Ktravis_time:end:0ae6f648:start=1788501901166202706,finish=1788501901169546605,duration=3343899,event=home_paths[0Ktravis_time:start:2a5efaf4[0Ktravis_time:end:2a5efaf4:start=1788501901173573439,finish=1788501901193034176,duration=19460737,event=disable_initramfs[0Ktravis_time:start:0c078999[0Ktravis_time:end:0c078999:start=1788501901197408059,finish=1788501901437603346,duration=240195287,event=disable_ssh_roaming[0Ktravis_time:start:05bf945e[0Ktravis_time:end:05bf945e:start=1788501901441476472,finish=1788501901443920159,duration=2443687,event=debug_tools[0Ktravis_time:start:13102ab7[0Ktravis_time:end:13102ab7:start=1788501901447330688,finish=1788501901450863331,duration=3532643,event=uninstall_oclint[0Ktravis_time:start:17db36ec[0Ktravis_time:end:17db36ec:start=1788501901455206547,finish=1788501901458588352,duration=3381805,event=rvm_use[0Ktravis_time:start:078f1526[0Ktravis_time:end:078f1526:start=1788501901462046758,finish=1788501901475027333,duration=12980575,event=rm_etc_boto_cfg[0Ktravis_time:start:0e763f43[0Ktravis_time:end:0e763f43:start=1788501901479594987,finish=1788501901483941408,duration=4346421,event=rm_oraclejdk8_symlink[0Ktravis_time:start:1bd03c43[0Ktravis_time:end:1bd03c43:start=1788501901488321486,finish=1788501901616464746,duration=128143260,event=enable_i386[0Ktravis_time:start:08208dda[0Ktravis_time:end:08208dda:start=1788501901620607718,finish=1788501901625590103,duration=4982385,event=update_rubygems[0Ktravis_time:start:0722f9a0[0Ktravis_time:end:0722f9a0:start=1788501901629156298,finish=1788501902717095922,duration=1087939624,event=ensure_path_components[0Ktravis_time:start:2e9ad960[0Ktravis_time:end:2e9ad960:start=1788501902720776685,finish=1788501902723379194,duration=2602509,event=redefine_curl[0Ktravis_time:start:0115966a[0Ktravis_time:end:0115966a:start=1788501902727828664,finish=1788501902892433108,duration=164604444,event=nonblock_pipe[0Ktravis_time:start:1182adbe[0Ktravis_time:end:1182adbe:start=1788501902896158378,finish=1788501908946015850,duration=6049857472,event=apt_get_update[0Ktravis_time:start:24473d48[0Ktravis_time:end:24473d48:start=1788501908950152352,finish=1788501908952780075,duration=2627723,event=deprecate_xcode_64[0Ktravis_time:start:340b3177[0Ktravis_time:end:340b3177:start=1788501908956479234,finish=1788501913383935697,duration=4427456463,event=update_heroku[0Ktravis_time:start:21090a90[0Ktravis_time:end:21090a90:start=1788501913388727942,finish=1788501913391571472,duration=2843530,event=shell_session_update[0Ktravis_time:start:08641994[0Ktravis_fold:start:docker_mtu_and_registry_mirrors[0Ktravis_fold:end:docker_mtu_and_registry_mirrors[0Ktravis_time:end:08641994:start=1788501913395546179,finish=1788501916228018162,duration=2832471983,event=set_docker_mtu_and_registry_mirrors[0Ktravis_time:start:250c11a8[0Ktravis_fold:start:Docker[0Ktravis_fold:end:Docker[0Ktravis_time:end:250c11a8:start=1788501916231942969,finish=1788501916234859743,duration=2916774,event=docker_config[0Ktravis_time:start:12343f7a[0Ktravis_fold:start:resolvconf[0Ktravis_fold:end:resolvconf[0Ktravis_time:end:12343f7a:start=1788501916239435495,finish=1788501916320366202,duration=80930707,event=resolvconf[0Ktravis_time:start:0d91aa34[0Ktravis_time:end:0d91aa34:start=1788501916324289124,finish=1788501916535475073,duration=211185949,event=maven_central_mirror[0Ktravis_time:start:21019040[0Ktravis_time:end:21019040:start=1788501916539544901,finish=1788501916671532780,duration=131987879,event=maven_https[0K[33;1m3.9 is not installed; attempting download[0m
-[33;1mDownloading archive: https://storage.googleapis.com/travis-ci-language-archives/python/binaries/ubuntu/22.04/x86_64/python-3.9.tar.bz2[0m
-travis_time:start:17e819b6[0K$ curl -sSf --retry 5 -o python-3.9.tar.bz2 ${archive_url}
-travis_time:end:17e819b6:start=1788501916755932530,finish=1788501917410736815,duration=654804285,event=configure[0Ktravis_time:start:2c4aef8a[0K$ sudo tar xjf python-3.9.tar.bz2 --directory /
-travis_time:end:2c4aef8a:start=1788501917415378810,finish=1788501934421834082,duration=17006455272,event=configure[0Ktravis_time:start:25eb088c[0Ktravis_time:end:25eb088c:start=1788501934454892433,finish=1788501934458344225,duration=3451792,event=fix_ps4[0Ktravis_time:start:29bd06e5[0K
-travis_fold:start:git.checkout[0Ktravis_time:start:02937418[0Ktravis_time:end:02937418:start=1788501934468301616,finish=1788501934481515658,duration=13214042,event=checkout[0Ktravis_time:start:088e9600[0K$ git clone --depth=50 --branch=6.1.2.1 https://github.com/noironetworks/acc-provision.git noironetworks/acc-provision
-Cloning into 'noironetworks/acc-provision'...
-warning: refs/tags/6.1.2.1 0b81ac1ac9bcaf7ad06bc3440616dcff450f455d is not a commit!
-Note: switching to '7aa7b44f103b2f19261d6cfca9d78ab6560dd292'.
-
-You are in 'detached HEAD' state. You can look around, make experimental
-changes and commit them, and you can discard any commits you make in this
-state without impacting any branches by switching back to a branch.
-
-If you want to create a new branch to retain commits you create, you may
-do so (now or later) by using -c with the switch command. Example:
-
-  git switch -c <new-branch-name>
-
-Or undo this operation with:
-
-  git switch -
-
-Turn off this advice by setting config variable advice.detachedHead to false
-
-travis_time:end:088e9600:start=1788501934486730732,finish=1788501937870708955,duration=3383978223,event=checkout[0K$ cd noironetworks/acc-provision
-$ git checkout -qf 6.1.2.1
-travis_fold:end:git.checkout[0K
-travis_time:end:088e9600:start=1788501934486730732,finish=1788501938479967889,duration=3993237157,event=checkout[0Ktravis_time:start:14f96aff[0K
-[33;1mSetting environment variables from repository settings[0m
-$ export TRAVIS_TAGGER=[secure]
-$ export PYPI_PASS=[secure]
-$ export PYPI_USER=[secure]
-$ export TEST_PYPI_USER=[secure]
-$ export TEST_PYPI_PASS=[secure]
-
-[33;1mSetting environment variables from .travis.yml[0m
-$ export DEFAULT_BRANCH=master
-$ export GOPROXY=https://proxy.golang.org,https://goproxy.io,direct
-
-travis_time:end:14f96aff:start=1788501938485785254,finish=1788501938492940635,duration=7155381,event=env[0Ktravis_time:start:38548c08[0K$ source ~/virtualenv/python3.9/bin/activate
-travis_time:end:38548c08:start=1788501938499833712,finish=1788501938508869903,duration=9036191,event=[0K$ python --version
-Python 3.9.24
-$ pip --version
-pip 25.2 from /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages/pip (python 3.9)
-Could not locate requirements.txt. Override the install: key in your .travis.yml to install dependencies.
-travis_fold:start:before_script.1[0Ktravis_time:start:073da102[0K$ export UPSTREAM_ID=81c2369
-travis_time:end:073da102:start=1788501939019762598,finish=1788501939023549191,duration=3786593,event=before_script[0Ktravis_fold:end:before_script.1[0Ktravis_fold:start:before_script.2[0Ktravis_time:start:28566958[0K$ eval "$(GIMME_GO_VERSION=1.22.5 gimme)"
-gimme: command not found
-travis_time:end:28566958:start=1788501939029729869,finish=1788501939223317603,duration=193587734,event=before_script[0Ktravis_fold:end:before_script.2[0Ktravis_fold:start:before_script.3[0Ktravis_time:start:07151b32[0K$ export TRAVIS_GO_VERSION=1.22.5
-travis_time:end:07151b32:start=1788501939228091933,finish=1788501939231486294,duration=3394361,event=before_script[0Ktravis_fold:end:before_script.3[0Ktravis_fold:start:before_script.4[0Ktravis_time:start:01d0beb5[0K$ export TRAVIS_GO_IMPORT_PATH=github.com/noironetworks/aci-containers
-travis_time:end:01d0beb5:start=1788501939236721007,finish=1788501939240146859,duration=3425852,event=before_script[0Ktravis_fold:end:before_script.4[0Ktravis_fold:start:before_script.5[0Ktravis_time:start:06f083b8[0K$ export TRAVIS_BUILD_USER="$(curl -s "https://api.travis-ci.com/v3/build/$TRAVIS_BUILD_ID" | jq -r .created_by.login)"
-travis_time:end:06f083b8:start=1788501939245541287,finish=1788501939544214912,duration=298673625,event=before_script[0Ktravis_fold:end:before_script.5[0Ktravis_fold:start:before_script.6[0Ktravis_time:start:08c39863[0K$ go version
-go version go1.25.3 linux/amd64
-travis_time:end:08c39863:start=1788501939549220608,finish=1788501940157517267,duration=608296659,event=before_script[0Ktravis_fold:end:before_script.6[0Ktravis_time:start:07eb94cd[0K$ echo "Skip running UTs"
-Skip running UTs
-travis_time:end:07eb94cd:start=1788501940163400970,finish=1788501940167293167,duration=3892197,event=script[0K[32;1mThe command "echo "Skip running UTs"" exited with 0.[0m
-travis_time:start:03b254b3[0K$ git clone http://www.github.com/noironetworks/cicd -b main /tmp/cicd
-Cloning into '/tmp/cicd'...
-warning: redirecting to https://github.com/noironetworks/cicd.git/
-travis_time:end:03b254b3:start=1788501940172580111,finish=1788501940894067909,duration=721487798,event=script[0K[32;1mThe command "git clone http://www.github.com/noironetworks/cicd -b main /tmp/cicd" exited with 0.[0m
-travis_time:start:31a34e8e[0K$ pip install jq pyyaml pytz || travis_terminate 1
-Collecting jq
-  Downloading jq-1.12.0-cp39-cp39-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.0 kB)
-Collecting pyyaml
-  Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
-Collecting pytz
-  Downloading pytz-2026.3.post1-py2.py3-none-any.whl.metadata (22 kB)
-Downloading jq-1.12.0-cp39-cp39-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (759 kB)
-Downloading pyyaml-6.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (750 kB)
-Downloading pytz-2026.3.post1-py2.py3-none-any.whl (508 kB)
-Installing collected packages: pytz, pyyaml, jq
-Successfully installed jq-1.12.0 pytz-2026.3.post1 pyyaml-6.0.3
-travis_time:end:31a34e8e:start=1788501940899332535,finish=1788501942481072954,duration=1581740419,event=script[0K[32;1mThe command "pip install jq pyyaml pytz || travis_terminate 1" exited with 0.[0m
-travis_time:start:100936b0[0K$ /tmp/cicd/travis/show-image-tags.sh || travis_terminate 1
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-+echo 'The tag 6.1.2.1.81c2369 will be replaced by the following tags:'
-The tag 6.1.2.1.81c2369 will be replaced by the following tags:
-+export UPSTREAM_IMAGE_Z_TAG
-++curl -L -s https://quay.io/api/v1/repository/noiro/acc-provision-operator/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.033126.1125
-+echo 'acc-provision-operator: 6.1.2.1.81c2369.033126.1125'
-acc-provision-operator: 6.1.2.1.81c2369.033126.1125
-++curl -L -s https://quay.io/api/v1/repository/noiro/aci-containers-controller/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.071026.12067
-+echo 'aci-containers-controller: 6.1.2.1.81c2369.071026.12067'
-aci-containers-controller: 6.1.2.1.81c2369.071026.12067
-++curl -L -s https://quay.io/api/v1/repository/noiro/aci-containers-host/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.071026.12067
-+echo 'aci-containers-host: 6.1.2.1.81c2369.071026.12067'
-aci-containers-host: 6.1.2.1.81c2369.071026.12067
-++curl -L -s https://quay.io/api/v1/repository/noiro/aci-containers-operator/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.071026.12067
-+echo 'aci-containers-operator: 6.1.2.1.81c2369.071026.12067'
-aci-containers-operator: 6.1.2.1.81c2369.071026.12067
-++curl -L -s https://quay.io/api/v1/repository/noiro/cnideploy/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.071026.12067
-+echo 'cnideploy: 6.1.2.1.81c2369.071026.12067'
-cnideploy: 6.1.2.1.81c2369.071026.12067
-++curl -L -s https://quay.io/api/v1/repository/noiro/openvswitch/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.071026.12067
-+echo 'openvswitch: 6.1.2.1.81c2369.071026.12067'
-openvswitch: 6.1.2.1.81c2369.071026.12067
-++curl -L -s https://quay.io/api/v1/repository/noiro/opflex/tag/
-++jq -r ' . as $parent | ( .tags[] | select(.name==$ENV.UPSTREAM_IMAGE_Z_TAG) | .manifest_digest as $digest | ($parent.tags[] | select((.manifest_digest==$digest) and .name!=$ENV.UPSTREAM_IMAGE_Z_TAG) | .name ) )'
-+OTHER_TAG_FOR_Z_TAG=6.1.2.1.81c2369.063026.5315
-+echo 'opflex: 6.1.2.1.81c2369.063026.5315'
-opflex: 6.1.2.1.81c2369.063026.5315
-travis_time:end:100936b0:start=1788501942486239857,finish=1788501944552857962,duration=2066618105,event=script[0K[32;1mThe command "/tmp/cicd/travis/show-image-tags.sh || travis_terminate 1" exited with 0.[0m
-travis_time:start:05b84150[0K$ /tmp/cicd/travis/check-git-tag.sh; RETURN_CODE=$? ; if [ $RETURN_CODE -eq 140 ]; then travis_terminate 0; elif [ $RETURN_CODE -ne 0 ]; then travis_terminate $RETURN_CODE; fi
-++dirname /tmp/cicd/travis/check-git-tag.sh
-+SCRIPTS_DIR=/tmp/cicd/travis
-+source /tmp/cicd/travis/globals.sh
-++set -x
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-+git show --summary
-commit 7aa7b44f103b2f19261d6cfca9d78ab6560dd292
-Merge: a788172 075cfc8
++ git show --summary
+commit 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+Merge: 6f3d67f3 dd9de375
 Author: Burhan Qayoom <72485283+burhan20@users.noreply.github.com>
-Date:   Fri Sep 4 11:30:53 2026 +0530
+Date:   Thu Dec 24 10:54:31 2026 +0530
 
-    Merge pull request #1457 from noironetworks/hpp-dir-doc
+    Merge pull request #1836 from noironetworks/fix-netpol-combined-peers-same-ns-false-permit
     
-    Update HPP distribution optimization documentation
+    Require both NetworkPolicy peer selectors to match
 
-+EXPECTED_TAG_PREFIX=6.1.2.1
-+[[ 6.1.2.1 != \6\.\1\.\2\.\1* ]]
-++git show -s --format=%B 6.1.2.1
-++grep 'Created by Travis Job'
-+tag_message=
-+[[ ! -z '' ]]
-travis_time:end:05b84150:start=1788501944557980869,finish=1788501944584192847,duration=26211978,event=script[0K[32;1mThe command "/tmp/cicd/travis/check-git-tag.sh; RETURN_CODE=$? ; if [ $RETURN_CODE -eq 140 ]; then travis_terminate 0; elif [ $RETURN_CODE -ne 0 ]; then travis_terminate $RETURN_CODE; fi" exited with 0.[0m
-travis_time:start:08ec95c0[0K$ pip install ./provision || travis_terminate 1
-Processing ./provision
-  Preparing metadata (setup.py): started
-  Preparing metadata (setup.py): finished with status 'done'
-Collecting requests (from acc_provision==6.1.2.1)
-  Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
-Requirement already satisfied: pyyaml in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from acc_provision==6.1.2.1) (6.0.3)
-Collecting jinja2 (from acc_provision==6.1.2.1)
-  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
-Collecting pyopenssl (from acc_provision==6.1.2.1)
-  Downloading pyopenssl-26.4.0-py3-none-any.whl.metadata (22 kB)
-Collecting MarkupSafe (from acc_provision==6.1.2.1)
-  Downloading markupsafe-3.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
-Collecting ruamel.yaml (from acc_provision==6.1.2.1)
-  Downloading ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
-Requirement already satisfied: packaging in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from acc_provision==6.1.2.1) (25.0)
-Collecting cryptography<51,>=49.0.0 (from pyopenssl->acc_provision==6.1.2.1)
-  Downloading cryptography-50.0.1-cp39-abi3-manylinux_2_34_x86_64.whl.metadata (4.3 kB)
-Requirement already satisfied: typing-extensions>=4.9 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from pyopenssl->acc_provision==6.1.2.1) (4.15.0)
-Collecting cffi>=2.0.0 (from cryptography<51,>=49.0.0->pyopenssl->acc_provision==6.1.2.1)
-  Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
-Collecting pycparser (from cffi>=2.0.0->cryptography<51,>=49.0.0->pyopenssl->acc_provision==6.1.2.1)
-  Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
-Collecting charset_normalizer<4,>=2 (from requests->acc_provision==6.1.2.1)
-  Downloading charset_normalizer-3.5.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (45 kB)
-Collecting idna<4,>=2.5 (from requests->acc_provision==6.1.2.1)
-  Downloading idna-3.19-py3-none-any.whl.metadata (9.2 kB)
-Collecting urllib3<3,>=1.21.1 (from requests->acc_provision==6.1.2.1)
-  Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
-Requirement already satisfied: certifi>=2017.4.17 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from requests->acc_provision==6.1.2.1) (2025.10.5)
-Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
-Downloading markupsafe-3.0.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
-Downloading pyopenssl-26.4.0-py3-none-any.whl (56 kB)
-Downloading cryptography-50.0.1-cp39-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
-Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
-Downloading pycparser-2.23-py3-none-any.whl (118 kB)
-Downloading requests-2.32.5-py3-none-any.whl (64 kB)
-Downloading charset_normalizer-3.5.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (262 kB)
-Downloading idna-3.19-py3-none-any.whl (68 kB)
-Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
-Downloading ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
-Building wheels for collected packages: acc_provision
-  DEPRECATION: Building 'acc_provision' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'acc_provision'. Discussion can be found at https://github.com/pypa/pip/issues/6334
-  Building wheel for acc_provision (setup.py): started
-  Building wheel for acc_provision (setup.py): finished with status 'done'
-  Created wheel for acc_provision: filename=acc_provision-6.1.2.1-py3-none-any.whl size=329938 sha256=fad7e2f11bcb46d07bb5dad3bfd3e186d59c9670acc8620ce5d6d399bcaedab9
-  Stored in directory: /tmp/pip-ephem-wheel-cache-vj936t_v/wheels/56/dd/c6/8a2a959cadadff5dabaf44502f5c6e9183eb87e36452913ad0
-Successfully built acc_provision
-Installing collected packages: urllib3, ruamel.yaml, pycparser, MarkupSafe, idna, charset_normalizer, requests, jinja2, cffi, cryptography, pyopenssl, acc_provision
-Successfully installed MarkupSafe-3.0.3 acc_provision-6.1.2.1 cffi-2.0.0 charset_normalizer-3.5.1 cryptography-50.0.1 idna-3.19 jinja2-3.1.6 pycparser-2.23 pyopenssl-26.4.0 requests-2.32.5 ruamel.yaml-0.19.1 urllib3-2.6.3
-travis_time:end:08ec95c0:start=1788501944591087223,finish=1788501950201685659,duration=5610598436,event=script[0K[32;1mThe command "pip install ./provision || travis_terminate 1" exited with 0.[0m
-travis_time:start:065591a0[0K$ /tmp/cicd/travis/clone-aci-containers-repo.sh || travis_terminate 1
-++dirname /tmp/cicd/travis/clone-aci-containers-repo.sh
-+SCRIPTS_DIR=/tmp/cicd/travis
-+source /tmp/cicd/travis/globals.sh
-++set -x
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-+git clone --depth=50 --branch=6.1.2.1 https://github.com/noironetworks/aci-containers.git /tmp/noironetworks/aci-containers
-Cloning into '/tmp/noironetworks/aci-containers'...
-warning: refs/tags/6.1.2.1 389fc44fed921b41ce6fa7c3c83b79fe9d5b87da is not a commit!
-Note: switching to '1f9b69bad49619cef494faa0369ef60876ec5289'.
-
-You are in 'detached HEAD' state. You can look around, make experimental
-changes and commit them, and you can discard any commits you make in this
-state without impacting any branches by switching back to a branch.
-
-If you want to create a new branch to retain commits you create, you may
-do so (now or later) by using -c with the switch command. Example:
-
-  git switch -c <new-branch-name>
-
-Or undo this operation with:
-
-  git switch -
-
-Turn off this advice by setting config variable advice.detachedHead to false
-
-travis_time:end:065591a0:start=1788501950206945026,finish=1788501956782679908,duration=6575734882,event=script[0K[32;1mThe command "/tmp/cicd/travis/clone-aci-containers-repo.sh || travis_terminate 1" exited with 0.[0m
-travis_time:start:1cbb4380[0K$ pushd /tmp/noironetworks/aci-containers
-/tmp/noironetworks/aci-containers ~/build/noironetworks/acc-provision
-travis_time:end:1cbb4380:start=1788501956787386424,finish=1788501956790825450,duration=3439026,event=script[0K[32;1mThe command "pushd /tmp/noironetworks/aci-containers" exited with 0.[0m
-travis_time:start:04a5140c[0K$ git checkout -qf ${TRAVIS_TAG}
-travis_time:end:04a5140c:start=1788501956796078207,finish=1788501957775438169,duration=979359962,event=script[0K[32;1mThe command "git checkout -qf ${TRAVIS_TAG}" exited with 0.[0m
-travis_time:start:1f3eef80[0K$ /tmp/cicd/travis/show-git-repo-status.sh
-+git show --summary
-commit 1f9b69bad49619cef494faa0369ef60876ec5289
-Merge: 506621a8 108882eb
-Author: Jeffin Kottaram <139225248+jeffinkottaram@users.noreply.github.com>
-Date:   Thu Jul 30 16:05:42 2026 +0530
-
-    Merge pull request #1766 from noironetworks/revert-apic-non-deletable-objects
-    
-    Revert "Fix(apicapi): prevent invalid delete of APIC owned helper MOs"
-
-+git status
++ git status
 Not currently on any branch.
 nothing to commit, working tree clean
-+git branch
++ git branch
 * (no branch)
-+git tag --points-at HEAD
++ git tag --points-at HEAD
 6.1.2.1
-travis_time:end:1f3eef80:start=1788501957780447084,finish=1788501957838018108,duration=57571024,event=script[0K[32;1mThe command "/tmp/cicd/travis/show-git-repo-status.sh" exited with 0.[0m
-travis_time:start:2a648924[0K$ make -C . dist-static/acikubectl || travis_terminate 1
 make: Entering directory '/tmp/noironetworks/aci-containers'
-CGO_ENABLED=0 GOOS=linux go build -v -trimpath -ldflags=" -X github.com/noironetworks/aci-containers/pkg/controller.buildTime=09-04-2026.06:05:57.UTC -X github.com/noironetworks/aci-containers/pkg/controller.gitCommit=1f9b69bad49619cef494faa0369ef60876ec5289 -X github.com/noironetworks/aci-containers/pkg/gbpserver.buildTime=09-04-2026.06:05:57.UTC -X github.com/noironetworks/aci-containers/pkg/gbpserver.gitCommit=1f9b69bad49619cef494faa0369ef60876ec5289 -X github.com/noironetworks/aci-containers/pkg/hostagent.buildTime=09-04-2026.06:05:57.UTC -X github.com/noironetworks/aci-containers/pkg/hostagent.gitCommit=1f9b69bad49619cef494faa0369ef60876ec5289 -X github.com/noironetworks/aci-containers/pkg/acicontainersoperator.buildTime=09-04-2026.06:05:57.UTC -X github.com/noironetworks/aci-containers/pkg/acicontainersoperator.gitCommit=1f9b69bad49619cef494faa0369ef60876ec5289 -s -w" -a -installsuffix cgo -o dist-static/acikubectl github.com/noironetworks/aci-containers/cmd/acikubectl
-go: downloading go1.26.0 (linux/amd64)
+CGO_ENABLED=0 GOOS=linux go build -v -trimpath -ldflags=" -X github.com/noironetworks/aci-containers/pkg/controller.buildTime=12-24-2026.13:46:47.UTC -X github.com/noironetworks/aci-containers/pkg/controller.gitCommit=9c49185a6dedb8ccad613a891fcf1b982dc33b36 -X github.com/noironetworks/aci-containers/pkg/gbpserver.buildTime=12-24-2026.13:46:47.UTC -X github.com/noironetworks/aci-containers/pkg/gbpserver.gitCommit=9c49185a6dedb8ccad613a891fcf1b982dc33b36 -X github.com/noironetworks/aci-containers/pkg/hostagent.buildTime=12-24-2026.13:46:47.UTC -X github.com/noironetworks/aci-containers/pkg/hostagent.gitCommit=9c49185a6dedb8ccad613a891fcf1b982dc33b36 -X github.com/noironetworks/aci-containers/pkg/acicontainersoperator.buildTime=12-24-2026.13:46:47.UTC -X github.com/noironetworks/aci-containers/pkg/acicontainersoperator.gitCommit=9c49185a6dedb8ccad613a891fcf1b982dc33b36 -s -w" -a -installsuffix cgo -o dist-static/acikubectl github.com/noironetworks/aci-containers/cmd/acikubectl
 internal/goarch
 internal/unsafeheader
+internal/byteorder
 internal/cpu
 internal/abi
-internal/bytealg
-internal/byteorder
-internal/chacha8rand
 internal/coverage/rtcov
 internal/godebugs
 internal/goexperiment
 internal/goos
 internal/profilerecord
-internal/runtime/atomic
 internal/runtime/syscall/linux
+internal/runtime/atomic
+internal/bytealg
+internal/chacha8rand
 math/bits
 internal/runtime/exithook
-internal/strconv
 internal/runtime/gc
+internal/strconv
 internal/runtime/sys
-internal/runtime/gc/scan
 internal/asan
 internal/msan
-internal/race
 internal/runtime/math
-internal/runtime/maps
-internal/runtime/cgroup
+internal/runtime/gc/scan
 internal/runtime/pprof/label
 internal/stringslite
+internal/race
 internal/trace/tracev2
+internal/runtime/maps
 sync/atomic
-internal/sync
+internal/runtime/cgroup
 internal/synctest
 unicode
-runtime
 unicode/utf8
+internal/sync
 cmp
 math
 crypto/internal/fips140/alias
+runtime
 crypto/internal/fips140deps/byteorder
 crypto/internal/fips140deps/cpu
 crypto/internal/constanttime
@@ -523,6 +77,7 @@ github.com/noironetworks/aci-containers/pkg/nodeinfo/apis/aci.snat
 google.golang.org/protobuf/internal/flags
 google.golang.org/protobuf/internal/set
 k8s.io/apimachinery/pkg/api/safe
+github.com/go-openapi/swag/cmdutils
 github.com/noironetworks/aci-containers/pkg/nodepodif/apis/acipolicy
 github.com/noironetworks/aci-containers/pkg/rdconfig/apis/aci.snat
 github.com/noironetworks/aci-containers/pkg/snatglobalinfo/apis/aci.snat
@@ -545,187 +100,182 @@ golang.org/x/text/encoding/internal/identifier
 golang.org/x/text/internal/utf8internal
 github.com/pelletier/go-toml/v2/internal/characters
 github.com/spf13/viper/internal/features
+iter
+weak
 internal/reflectlite
 sync
+slices
+maps
+k8s.io/klog/v2/internal/dbg
+runtime/metrics
+k8s.io/apimachinery/pkg/util/sets
 errors
-iter
+sort
+internal/bisect
 io
 strconv
-reflect
-bytes
-slices
 internal/oserror
+bytes
 path
-internal/bisect
 internal/godebug
+reflect
 syscall
-time
-internal/fmtsort
-internal/syscall/unix
-internal/syscall/execenv
 internal/testlog
-maps
 strings
-bufio
-sort
-io/fs
-internal/filepathlite
-internal/poll
-encoding/binary
-os
 hash
 hash/crc32
-context
+bufio
 crypto
 crypto/internal/fips140deps/godebug
 crypto/internal/fips140
 crypto/internal/impl
-crypto/internal/fips140/sha256
 crypto/internal/fips140/sha3
+crypto/internal/fips140/sha256
 crypto/internal/fips140/sha512
+math/rand/v2
+time
+internal/syscall/unix
+internal/syscall/execenv
 crypto/internal/fips140/hmac
+crypto/internal/randutil
+math/rand
 crypto/internal/fips140/check
+crypto/internal/fips140/aes
+crypto/fips140
+crypto/internal/fips140/bigmod
+io/fs
+internal/filepathlite
+internal/poll
+context
+internal/fmtsort
+encoding/binary
+crypto/internal/fips140deps/time
+crypto/sha3
+crypto/internal/entropy/v1.0.0
+crypto/internal/fips140/nistec/fiat
+crypto/internal/fips140hash
+crypto/internal/fips140/edwards25519/field
+os
+crypto/internal/fips140cache
+internal/saferio
+crypto/internal/fips140/hkdf
+vendor/golang.org/x/crypto/internal/poly1305
+crypto/internal/fips140/edwards25519
+crypto/internal/fips140/tls12
+crypto/internal/fips140/tls13
+crypto/tls/internal/fips140tls
+encoding/base64
+vendor/golang.org/x/net/dns/dnsmessage
+crypto/internal/fips140/nistec
+encoding/pem
 fmt
 path/filepath
-crypto/internal/fips140/aes
-crypto/internal/fips140deps/time
-crypto/internal/entropy/v1.0.0
 crypto/internal/sysrand
-os/user
-compress/flate
-archive/tar
-compress/gzip
+vendor/golang.org/x/sys/cpu
 crypto/internal/fips140/drbg
 crypto/internal/fips140/aes/gcm
-crypto/fips140
+os/user
+archive/tar
+compress/flate
 crypto/internal/fips140only
 crypto/cipher
 crypto/internal/boring
-math/rand/v2
-math/rand
-crypto/internal/randutil
-math/big
+compress/gzip
 crypto/internal/rand
-crypto/internal/fips140/bigmod
+math/big
 crypto/internal/fips140/rsa
-crypto/sha3
-crypto/internal/fips140hash
 crypto/sha256
 crypto/aes
 crypto/des
-crypto/internal/fips140/nistec/fiat
-crypto/rand
-crypto/internal/boring/bbig
-crypto/rsa
-crypto/internal/fips140/edwards25519/field
-weak
-crypto/internal/fips140cache
-crypto/sha512
-internal/saferio
-encoding/asn1
-crypto/internal/fips140/nistec
-vendor/golang.org/x/crypto/cryptobyte
-crypto/internal/fips140/edwards25519
 crypto/internal/fips140/ecdh
-crypto/ecdh
-crypto/elliptic
 crypto/internal/fips140/ecdsa
+crypto/ecdh
+crypto/sha512
 crypto/internal/fips140/ed25519
-crypto/ed25519
-crypto/ecdsa
-crypto/internal/fips140/hkdf
 crypto/hkdf
 crypto/hmac
 crypto/internal/fips140/mlkem
-crypto/mlkem
 vendor/golang.org/x/crypto/chacha20
-vendor/golang.org/x/crypto/internal/poly1305
-vendor/golang.org/x/sys/cpu
-vendor/golang.org/x/crypto/chacha20poly1305
-crypto/hpke
-crypto/internal/fips140/tls12
-crypto/internal/fips140/tls13
 crypto/md5
+vendor/golang.org/x/crypto/chacha20poly1305
+crypto/mlkem
 crypto/rc4
 crypto/sha1
-crypto/tls/internal/fips140tls
-crypto/dsa
 encoding/hex
-crypto/x509/pkix
-encoding/base64
-vendor/golang.org/x/net/dns/dnsmessage
-encoding/pem
 internal/singleflight
 unique
-net/netip
+crypto/hpke
 encoding/json
+net/netip
+crypto/rand
+crypto/internal/boring/bbig
+crypto/elliptic
+crypto/rsa
+encoding/asn1
+crypto/ed25519
+crypto/dsa
 net
 net/url
+vendor/golang.org/x/crypto/cryptobyte
+crypto/x509/pkix
 vendor/golang.org/x/text/transform
 log
-vendor/golang.org/x/text/unicode/bidi
-vendor/golang.org/x/text/secure/bidirule
 vendor/golang.org/x/text/unicode/norm
-crypto/x509
-golang.org/x/net/internal/socks
-golang.org/x/net/proxy
-vendor/golang.org/x/net/idna
-net/textproto
-vendor/golang.org/x/net/http/httpguts
-vendor/golang.org/x/net/http/httpproxy
+vendor/golang.org/x/text/unicode/bidi
+crypto/ecdsa
+vendor/golang.org/x/text/secure/bidirule
 vendor/golang.org/x/net/http2/hpack
+vendor/golang.org/x/net/idna
 mime
-crypto/tls
 mime/quotedprintable
-mime/multipart
 net/http/internal
 net/http/internal/ascii
 gopkg.in/inf.v0
 encoding/base32
 github.com/x448/float16
-github.com/fxamacker/cbor/v2
 sigs.k8s.io/json/internal/golang/encoding/json
-net/http/httptrace
-net/http/internal/httpcommon
-net/http
-sigs.k8s.io/json
-k8s.io/apimachinery/pkg/runtime/serializer/cbor/internal/modes
-k8s.io/apimachinery/pkg/runtime/serializer/cbor/direct
-k8s.io/apimachinery/pkg/api/resource
+github.com/fxamacker/cbor/v2
 k8s.io/apimachinery/third_party/forked/golang/reflect
+crypto/x509
+golang.org/x/net/internal/socks
+golang.org/x/net/proxy
+net/textproto
+vendor/golang.org/x/net/http/httpguts
+vendor/golang.org/x/net/http/httpproxy
+mime/multipart
+sigs.k8s.io/json
 k8s.io/apimachinery/pkg/conversion
 k8s.io/apimachinery/pkg/fields
 regexp/syntax
-regexp
-k8s.io/apimachinery/pkg/api/validate/content
-k8s.io/apimachinery/pkg/util/sets
 k8s.io/apimachinery/pkg/util/errors
-k8s.io/apimachinery/pkg/util/validation/field
 flag
 log/slog/internal/buffer
+crypto/tls
 log/slog
+regexp
+k8s.io/apimachinery/pkg/runtime/serializer/cbor/internal/modes
+k8s.io/apimachinery/pkg/runtime/serializer/cbor/direct
+k8s.io/apimachinery/pkg/api/resource
+k8s.io/apimachinery/pkg/api/validate/content
+k8s.io/apimachinery/pkg/util/validation/field
 github.com/go-logr/logr
 k8s.io/klog/v2/internal/severity
 k8s.io/klog/v2/internal/buffer
 k8s.io/klog/v2/internal/clock
-k8s.io/klog/v2/internal/dbg
 k8s.io/klog/v2/internal/serialize
 k8s.io/klog/v2/internal/sloghandler
-github.com/gorilla/websocket
-k8s.io/klog/v2
 k8s.io/utils/internal/third_party/forked/golang/net
-k8s.io/utils/net
 go/token
-k8s.io/apimachinery/pkg/util/validation
+k8s.io/utils/net
+k8s.io/klog/v2
 go/internal/scannerhooks
 go/scanner
-go/ast
-k8s.io/apimachinery/pkg/labels
 go/doc/comment
+go/ast
 internal/lazyregexp
+k8s.io/apimachinery/pkg/util/validation
 go/build/constraint
-go/doc
-go/parser
+k8s.io/apimachinery/pkg/labels
 k8s.io/apimachinery/pkg/api/operation
 k8s.io/apimachinery/pkg/conversion/queryparams
 k8s.io/apimachinery/pkg/runtime/schema
@@ -734,143 +284,239 @@ runtime/debug
 k8s.io/klog/v2/internal/verbosity
 k8s.io/klog/v2/textlogger
 k8s.io/apimachinery/pkg/util/naming
-k8s.io/apimachinery/pkg/util/runtime
 k8s.io/kube-openapi/pkg/util
+go/doc
+go/parser
 io/ioutil
-github.com/modern-go/reflect2
 github.com/modern-go/concurrent
+github.com/modern-go/reflect2
 go.yaml.in/yaml/v2
-github.com/json-iterator/go
 sigs.k8s.io/randfill/bytesource
 sigs.k8s.io/randfill
+net/http/httptrace
+net/http/internal/httpcommon
 k8s.io/apimachinery/pkg/util/intstr
+net/http
 golang.org/x/text/transform
 golang.org/x/text/unicode/bidi
+github.com/json-iterator/go
 golang.org/x/text/secure/bidirule
 golang.org/x/text/unicode/norm
-sigs.k8s.io/structured-merge-diff/v6/value
-golang.org/x/net/idna
-golang.org/x/net/http/httpguts
 golang.org/x/net/http2/hpack
-k8s.io/apimachinery/pkg/runtime
-golang.org/x/net/internal/httpcommon
 golang.org/x/net/internal/httpsfv
-golang.org/x/net/http2
 k8s.io/utils/ptr
-k8s.io/apimachinery/pkg/runtime/serializer/recognizer
 k8s.io/apimachinery/pkg/util/framer
 sigs.k8s.io/yaml
+golang.org/x/net/idna
 k8s.io/apimachinery/pkg/util/yaml
+golang.org/x/net/http/httpguts
+golang.org/x/net/internal/httpcommon
 github.com/munnerz/goautoneg
-k8s.io/apimachinery/pkg/runtime/serializer/streaming
 k8s.io/apimachinery/pkg/version
-k8s.io/apimachinery/pkg/util/version
-k8s.io/client-go/features
-k8s.io/client-go/pkg/version
 golang.org/x/sys/unix
-k8s.io/apimachinery/pkg/util/net
-k8s.io/apimachinery/pkg/watch
-k8s.io/apimachinery/pkg/apis/meta/v1
-golang.org/x/term
-k8s.io/client-go/tools/clientcmd/api
+k8s.io/apimachinery/pkg/util/version
+k8s.io/client-go/pkg/version
 k8s.io/client-go/tools/metrics
-golang.org/x/oauth2/internal
-golang.org/x/oauth2
+sigs.k8s.io/structured-merge-diff/v6/value
 k8s.io/utils/clock
-k8s.io/apimachinery/pkg/util/wait
 k8s.io/client-go/util/connrotation
 container/heap
 golang.org/x/time/rate
+github.com/davecgh/go-spew/spew
+k8s.io/utils/dump
+os/exec
+k8s.io/client-go/util/keyutil
+k8s.io/client-go/util/flowcontrol
+k8s.io/client-go/util/cert
+hash/fnv
+google.golang.org/protobuf/internal/detrand
+google.golang.org/protobuf/internal/pragma
+google.golang.org/protobuf/internal/errors
+embed
+google.golang.org/protobuf/encoding/protowire
+google.golang.org/protobuf/internal/editiondefaults
+google.golang.org/protobuf/internal/version
+go.yaml.in/yaml/v3
+google.golang.org/protobuf/reflect/protoreflect
+golang.org/x/term
+github.com/go-openapi/jsonpointer/jsonname
+github.com/go-openapi/jsonpointer
+google.golang.org/protobuf/internal/encoding/messageset
+google.golang.org/protobuf/internal/genid
+google.golang.org/protobuf/internal/order
+google.golang.org/protobuf/internal/strs
+google.golang.org/protobuf/reflect/protoregistry
+google.golang.org/protobuf/runtime/protoiface
+google.golang.org/protobuf/internal/descfmt
+google.golang.org/protobuf/proto
+google.golang.org/protobuf/internal/descopts
+google.golang.org/protobuf/internal/encoding/text
+google.golang.org/protobuf/internal/protolazy
+github.com/google/gnostic-models/jsonschema
+google.golang.org/protobuf/internal/encoding/defval
+google.golang.org/protobuf/encoding/prototext
+github.com/go-openapi/jsonreference/internal
+google.golang.org/protobuf/internal/filedesc
+github.com/go-openapi/jsonreference
+github.com/go-openapi/swag/conv
+github.com/go-openapi/swag/fileutils
+github.com/go-openapi/swag/jsonutils/adapters/ifaces
+github.com/go-openapi/swag/pools
+github.com/go-openapi/swag/typeutils
+github.com/go-openapi/swag/mangling
+github.com/go-openapi/swag/jsonutils/adapters/stdlib/json
+github.com/go-openapi/swag/netutils
+github.com/go-openapi/swag/stringutils
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json/internal
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json/internal/jsonflags
+google.golang.org/protobuf/internal/encoding/tag
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json/internal/jsonopts
+github.com/go-openapi/swag/jsonutils/adapters
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json/internal/jsonwire
+google.golang.org/protobuf/internal/impl
+github.com/go-openapi/swag/jsonutils
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json/jsontext
+github.com/go-openapi/swag/yamlutils
+github.com/gorilla/websocket
+k8s.io/apimachinery/pkg/util/runtime
+k8s.io/apimachinery/pkg/runtime
+golang.org/x/net/http2
+k8s.io/client-go/features
+golang.org/x/oauth2/internal
+golang.org/x/oauth2
+k8s.io/apimachinery/pkg/util/wait
+k8s.io/apimachinery/pkg/runtime/serializer/recognizer
+k8s.io/apimachinery/pkg/runtime/serializer/streaming
+k8s.io/client-go/tools/clientcmd/api
 k8s.io/client-go/util/workqueue
+github.com/go-openapi/swag/loading
+github.com/go-openapi/swag
+k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json
+sigs.k8s.io/structured-merge-diff/v6/schema
+sigs.k8s.io/structured-merge-diff/v6/fieldpath
+k8s.io/apimachinery/pkg/util/net
+sigs.k8s.io/structured-merge-diff/v6/typed
+k8s.io/apimachinery/pkg/watch
 k8s.io/client-go/transport
+k8s.io/apimachinery/pkg/apis/meta/v1
+google.golang.org/protobuf/internal/filetype
+google.golang.org/protobuf/runtime/protoimpl
+google.golang.org/protobuf/types/known/anypb
+github.com/google/gnostic-models/extensions
+google.golang.org/protobuf/types/descriptorpb
+github.com/google/gnostic-models/compiler
+k8s.io/kube-openapi/pkg/internal
+sigs.k8s.io/structured-merge-diff/v6/merge
+github.com/google/gnostic-models/openapiv2
+database/sql/driver
+github.com/google/gnostic-models/openapiv3
+github.com/google/uuid
+k8s.io/kube-openapi/pkg/cached
+hash/adler32
+compress/zlib
+encoding/xml
 github.com/noironetworks/aci-containers/pkg/fabricattachment/apis/aci.fabricattachment/v1
 github.com/noironetworks/aci-containers/pkg/nodeinfo/apis/aci.snat/v1
 k8s.io/apimachinery/pkg/api/meta
 k8s.io/apimachinery/pkg/apis/meta/v1/unstructured
 k8s.io/apimachinery/pkg/runtime/serializer/versioning
+k8s.io/apimachinery/pkg/api/errors
 k8s.io/apimachinery/pkg/runtime/serializer/json
 k8s.io/apimachinery/pkg/runtime/serializer/protobuf
-k8s.io/apimachinery/pkg/api/errors
-k8s.io/apimachinery/pkg/runtime/serializer
-github.com/noironetworks/aci-containers/pkg/nodeinfo/clientset/versioned/scheme
 k8s.io/apimachinery/pkg/runtime/serializer/cbor
 k8s.io/client-go/pkg/apis/clientauthentication
+k8s.io/apimachinery/pkg/runtime/serializer
 k8s.io/client-go/pkg/apis/clientauthentication/v1
+github.com/noironetworks/aci-containers/pkg/nodeinfo/clientset/versioned/scheme
 k8s.io/client-go/pkg/apis/clientauthentication/v1beta1
-github.com/davecgh/go-spew/spew
-k8s.io/client-go/pkg/apis/clientauthentication/install
-os/exec
-k8s.io/utils/dump
 k8s.io/client-go/rest/watch
-k8s.io/client-go/util/keyutil
-k8s.io/client-go/plugin/pkg/client/auth/exec
-k8s.io/client-go/util/cert
-k8s.io/client-go/util/flowcontrol
-hash/fnv
-k8s.io/client-go/rest
-google.golang.org/protobuf/internal/detrand
-google.golang.org/protobuf/internal/errors
-google.golang.org/protobuf/encoding/protowire
-google.golang.org/protobuf/internal/pragma
-google.golang.org/protobuf/reflect/protoreflect
-google.golang.org/protobuf/internal/encoding/messageset
-google.golang.org/protobuf/internal/genid
-google.golang.org/protobuf/internal/order
-github.com/noironetworks/aci-containers/pkg/nodeinfo/clientset/versioned/typed/aci.snat/v1
-google.golang.org/protobuf/internal/strs
-google.golang.org/protobuf/reflect/protoregistry
-google.golang.org/protobuf/runtime/protoiface
-google.golang.org/protobuf/internal/descfmt
-google.golang.org/protobuf/internal/descopts
-google.golang.org/protobuf/proto
-embed
-google.golang.org/protobuf/internal/editiondefaults
-google.golang.org/protobuf/internal/encoding/text
-google.golang.org/protobuf/internal/encoding/defval
-google.golang.org/protobuf/internal/protolazy
-google.golang.org/protobuf/internal/filedesc
-google.golang.org/protobuf/encoding/prototext
-google.golang.org/protobuf/internal/version
-go.yaml.in/yaml/v3
-google.golang.org/protobuf/internal/encoding/tag
-google.golang.org/protobuf/internal/impl
-github.com/google/gnostic-models/jsonschema
 k8s.io/api/apidiscovery/v2
-k8s.io/api/apidiscovery/v2beta1
 k8s.io/api/admissionregistration/v1
-k8s.io/api/admissionregistration/v1alpha1
-google.golang.org/protobuf/internal/filetype
-google.golang.org/protobuf/runtime/protoimpl
-google.golang.org/protobuf/types/known/anypb
-github.com/google/gnostic-models/extensions
-github.com/google/gnostic-models/compiler
-github.com/google/gnostic-models/openapiv2
-k8s.io/api/admissionregistration/v1beta1
 k8s.io/api/apiserverinternal/v1alpha1
+k8s.io/client-go/pkg/apis/clientauthentication/install
+k8s.io/client-go/plugin/pkg/client/auth/exec
 k8s.io/api/core/v1
 k8s.io/api/authentication/v1
+k8s.io/client-go/rest
 k8s.io/api/authentication/v1alpha1
+github.com/noironetworks/aci-containers/pkg/nodeinfo/clientset/versioned/typed/aci.snat/v1
 k8s.io/api/authentication/v1beta1
 k8s.io/api/authorization/v1
-k8s.io/api/authorization/v1beta1
-k8s.io/api/certificates/v1alpha1
-k8s.io/api/coordination/v1
-k8s.io/api/coordination/v1alpha2
-k8s.io/api/coordination/v1beta1
 k8s.io/apimachinery/pkg/api/equality
 k8s.io/apimachinery/pkg/api/validate
+k8s.io/api/admissionregistration/v1alpha1
+k8s.io/api/admissionregistration/v1beta1
+k8s.io/api/authorization/v1beta1
+k8s.io/apimachinery/pkg/apis/meta/v1/validation
+k8s.io/api/certificates/v1alpha1
+k8s.io/api/coordination/v1
 k8s.io/api/flowcontrol/v1
+k8s.io/api/coordination/v1alpha2
+k8s.io/api/scheduling/v1alpha3
+k8s.io/api/coordination/v1beta1
 k8s.io/api/flowcontrol/v1beta1
 k8s.io/api/flowcontrol/v1beta2
 k8s.io/api/flowcontrol/v1beta3
+k8s.io/api/lifecycle/v1alpha1
 k8s.io/api/policy/v1
 k8s.io/api/policy/v1beta1
 k8s.io/api/rbac/v1
 k8s.io/api/rbac/v1alpha1
 k8s.io/api/rbac/v1beta1
 k8s.io/api/resource/v1alpha3
-k8s.io/api/scheduling/v1alpha2
+k8s.io/api/storagemigration/v1
 k8s.io/api/storagemigration/v1beta1
+k8s.io/apimachinery/pkg/api/validation
+k8s.io/kube-openapi/pkg/util/proto
+k8s.io/kube-openapi/pkg/validation/spec
+github.com/emicklei/go-restful/v3/log
+github.com/noironetworks/aci-containers/pkg/nodepodif/apis/acipolicy/v1
+github.com/emicklei/go-restful/v3
+github.com/noironetworks/aci-containers/pkg/nodepodif/clientset/versioned/scheme
+github.com/noironetworks/aci-containers/pkg/nodepodif/clientset/versioned/typed/acipolicy/v1
+github.com/noironetworks/aci-containers/pkg/rdconfig/apis/aci.snat/v1
+github.com/noironetworks/aci-containers/pkg/rdconfig/clientset/versioned/scheme
+k8s.io/kube-openapi/pkg/schemaconv
+k8s.io/kube-openapi/pkg/spec3
+github.com/noironetworks/aci-containers/pkg/rdconfig/clientset/versioned/typed/aci.snat/v1
+k8s.io/apimachinery/pkg/util/managedfields/internal
+github.com/noironetworks/aci-containers/pkg/snatglobalinfo/apis/aci.snat/v1
+k8s.io/kube-openapi/pkg/common
+github.com/noironetworks/aci-containers/pkg/snatglobalinfo/clientset/versioned/scheme
+k8s.io/kube-openapi/pkg/handler3
+github.com/noironetworks/aci-containers/pkg/snatglobalinfo/clientset/versioned/typed/aci.snat/v1
+github.com/noironetworks/aci-containers/pkg/snatlocalinfo/apis/aci.snat/v1
+github.com/noironetworks/aci-containers/pkg/snatpolicy/apis/aci.snat/v1
+github.com/noironetworks/aci-containers/pkg/snatlocalinfo/clientset/versioned/scheme
+github.com/noironetworks/aci-containers/pkg/snatlocalinfo/clientset/versioned/typed/aci.snat/v1
+github.com/noironetworks/aci-containers/pkg/snatpolicy/clientset/versioned/scheme
+github.com/noironetworks/aci-containers/pkg/snatpolicy/clientset/versioned/typed/aci.snat/v1
+k8s.io/apimachinery/pkg/util/managedfields
+github.com/sirupsen/logrus
+k8s.io/client-go/applyconfigurations/internal
+gopkg.in/evanphx/json-patch.v4
+k8s.io/apimachinery/pkg/api/meta/testrestmapper
+k8s.io/client-go/openapi
+k8s.io/apimachinery/pkg/util/mergepatch
+k8s.io/apimachinery/third_party/forked/golang/json
+k8s.io/client-go/util/apply
+k8s.io/apimachinery/pkg/util/strategicpatch
+k8s.io/apimachinery/pkg/apis/meta/v1beta1
+k8s.io/apimachinery/pkg/util/cache
+github.com/pmezard/go-difflib/difflib
+text/tabwriter
+k8s.io/client-go/tools/cache/synctrack
+k8s.io/apimachinery/pkg/apis/meta/internalversion
+k8s.io/apimachinery/pkg/util/diff
+k8s.io/client-go/util/consistencydetector
+k8s.io/client-go/testing
+k8s.io/client-go/tools/pager
+k8s.io/apimachinery/pkg/apis/meta/internalversion/validation
+k8s.io/utils/buffer
+k8s.io/client-go/util/watchlist
+k8s.io/utils/trace
+github.com/evanphx/json-patch/v5/internal/json
+k8s.io/client-go/tools/cache
 k8s.io/api/apps/v1
 k8s.io/api/apps/v1beta1
 k8s.io/api/apps/v1beta2
@@ -879,8 +525,8 @@ k8s.io/api/autoscaling/v2
 k8s.io/api/batch/v1
 k8s.io/api/certificates/v1
 k8s.io/api/certificates/v1beta1
-k8s.io/api/batch/v1beta1
 k8s.io/api/discovery/v1
+k8s.io/api/batch/v1beta1
 k8s.io/api/discovery/v1beta1
 k8s.io/api/events/v1
 k8s.io/api/events/v1beta1
@@ -890,283 +536,352 @@ k8s.io/api/networking/v1beta1
 k8s.io/api/node/v1
 k8s.io/api/node/v1alpha1
 k8s.io/api/node/v1beta1
-k8s.io/api/resource/v1
 k8s.io/api/resource/v1beta1
+k8s.io/api/resource/v1
 k8s.io/api/resource/v1beta2
 k8s.io/api/scheduling/v1
 k8s.io/api/scheduling/v1beta1
 k8s.io/api/storage/v1
 k8s.io/api/storage/v1alpha1
 k8s.io/api/storage/v1beta1
-k8s.io/apimachinery/pkg/apis/meta/v1/validation
-k8s.io/apimachinery/pkg/api/validation
-google.golang.org/protobuf/types/descriptorpb
-github.com/google/gnostic-models/openapiv3
+k8s.io/client-go/gentype
+k8s.io/client-go/tools/reference
+github.com/evanphx/json-patch/v5
+expvar
+github.com/beorn7/perks/quantile
+github.com/cespare/xxhash/v2
+google.golang.org/protobuf/types/known/timestamppb
+github.com/prometheus/client_model/go
+google.golang.org/protobuf/encoding/protodelim
+github.com/prometheus/procfs/internal/fs
+github.com/prometheus/procfs/internal/parsers
+k8s.io/apimachinery/pkg/apis/meta/internalversion/scheme
 k8s.io/client-go/kubernetes/scheme
-github.com/josharian/intern
-github.com/mailru/easyjson/jlexer
-github.com/mailru/easyjson/buffer
-github.com/mailru/easyjson/jwriter
-gopkg.in/yaml.v3
-github.com/go-openapi/swag
-github.com/go-openapi/jsonpointer
-github.com/go-openapi/jsonreference/internal
-github.com/go-openapi/jsonreference
-k8s.io/kube-openapi/pkg/util/proto
-k8s.io/kube-openapi/pkg/internal/third_party/go-json-experiment/json
-sigs.k8s.io/structured-merge-diff/v6/schema
-sigs.k8s.io/structured-merge-diff/v6/fieldpath
-sigs.k8s.io/structured-merge-diff/v6/typed
-sigs.k8s.io/structured-merge-diff/v6/merge
-database/sql/driver
-github.com/google/uuid
-k8s.io/kube-openapi/pkg/cached
-k8s.io/kube-openapi/pkg/internal
-hash/adler32
-compress/zlib
-encoding/xml
-k8s.io/kube-openapi/pkg/validation/spec
-github.com/emicklei/go-restful/v3/log
-github.com/emicklei/go-restful/v3
-k8s.io/kube-openapi/pkg/schemaconv
-k8s.io/apimachinery/pkg/util/managedfields/internal
-k8s.io/kube-openapi/pkg/spec3
-k8s.io/apimachinery/pkg/util/managedfields
-k8s.io/kube-openapi/pkg/common
-github.com/noironetworks/aci-containers/pkg/nodepodif/apis/acipolicy/v1
-github.com/noironetworks/aci-containers/pkg/nodepodif/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/nodepodif/clientset/versioned/typed/acipolicy/v1
-github.com/noironetworks/aci-containers/pkg/rdconfig/apis/aci.snat/v1
-k8s.io/kube-openapi/pkg/handler3
-github.com/noironetworks/aci-containers/pkg/rdconfig/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/rdconfig/clientset/versioned/typed/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatglobalinfo/apis/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatglobalinfo/clientset/versioned/scheme
-k8s.io/client-go/openapi
-github.com/noironetworks/aci-containers/pkg/snatglobalinfo/clientset/versioned/typed/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatlocalinfo/apis/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatlocalinfo/clientset/versioned/scheme
+github.com/prometheus/procfs
+github.com/prometheus/common/model
+k8s.io/client-go/metadata
 k8s.io/client-go/discovery
-github.com/noironetworks/aci-containers/pkg/snatlocalinfo/clientset/versioned/typed/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatpolicy/apis/aci.snat/v1
-github.com/noironetworks/aci-containers/pkg/snatpolicy/clientset/versioned/scheme
+k8s.io/client-go/kubernetes/typed/authentication/v1
+k8s.io/client-go/kubernetes/typed/authentication/v1alpha1
+k8s.io/client-go/kubernetes/typed/authentication/v1beta1
+k8s.io/client-go/kubernetes/typed/authorization/v1
 github.com/noironetworks/aci-containers/pkg/nodeinfo/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/nodepodif/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/rdconfig/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/snatglobalinfo/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/snatlocalinfo/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/snatpolicy/clientset/versioned/typed/aci.snat/v1
 github.com/noironetworks/aci-containers/pkg/snatpolicy/clientset/versioned
-github.com/sirupsen/logrus
-k8s.io/client-go/applyconfigurations/internal
 k8s.io/client-go/applyconfigurations/meta/v1
-gopkg.in/evanphx/json-patch.v4
-k8s.io/apimachinery/pkg/api/meta/testrestmapper
-k8s.io/apimachinery/pkg/util/mergepatch
+k8s.io/client-go/kubernetes/typed/authorization/v1beta1
+github.com/prometheus/client_golang/prometheus/internal
+github.com/prometheus/common/expfmt
+sigs.k8s.io/controller-runtime/pkg/cache/cacheapi
+k8s.io/client-go/dynamic
 k8s.io/client-go/applyconfigurations/admissionregistration/v1
-k8s.io/apimachinery/third_party/forked/golang/json
-k8s.io/apimachinery/pkg/util/strategicpatch
-k8s.io/client-go/util/apply
-k8s.io/client-go/applyconfigurations/admissionregistration/v1alpha1
-k8s.io/client-go/testing
-k8s.io/client-go/applyconfigurations/admissionregistration/v1beta1
 k8s.io/client-go/applyconfigurations/apiserverinternal/v1alpha1
-k8s.io/client-go/gentype
-k8s.io/client-go/kubernetes/typed/admissionregistration/v1
-k8s.io/client-go/kubernetes/typed/admissionregistration/v1alpha1
-k8s.io/client-go/kubernetes/typed/admissionregistration/v1beta1
 k8s.io/client-go/kubernetes/typed/apiserverinternal/v1alpha1
 k8s.io/client-go/applyconfigurations/core/v1
 k8s.io/client-go/applyconfigurations/autoscaling/v1
-k8s.io/client-go/kubernetes/typed/authentication/v1
-k8s.io/client-go/kubernetes/typed/authentication/v1alpha1
-k8s.io/client-go/kubernetes/typed/authentication/v1beta1
-k8s.io/client-go/kubernetes/typed/authorization/v1
-k8s.io/client-go/kubernetes/typed/authorization/v1beta1
+k8s.io/client-go/kubernetes/typed/admissionregistration/v1
+k8s.io/client-go/applyconfigurations/admissionregistration/v1alpha1
+k8s.io/client-go/applyconfigurations/admissionregistration/v1beta1
+k8s.io/client-go/kubernetes/typed/admissionregistration/v1alpha1
+k8s.io/client-go/kubernetes/typed/admissionregistration/v1beta1
 k8s.io/client-go/kubernetes/typed/autoscaling/v1
 k8s.io/client-go/applyconfigurations/autoscaling/v2
-k8s.io/client-go/applyconfigurations/apps/v1
-k8s.io/client-go/applyconfigurations/apps/v1beta1
-k8s.io/client-go/kubernetes/typed/apps/v1beta1
-k8s.io/client-go/kubernetes/typed/apps/v1
-k8s.io/client-go/applyconfigurations/apps/v1beta2
+k8s.io/client-go/applyconfigurations/scheduling/v1alpha3
 k8s.io/client-go/kubernetes/typed/autoscaling/v2
-k8s.io/client-go/applyconfigurations/batch/v1
-k8s.io/client-go/kubernetes/typed/apps/v1beta2
-k8s.io/client-go/kubernetes/typed/batch/v1
-k8s.io/client-go/applyconfigurations/batch/v1beta1
 k8s.io/client-go/applyconfigurations/certificates/v1
-k8s.io/client-go/kubernetes/typed/certificates/v1
-k8s.io/client-go/kubernetes/typed/batch/v1beta1
 k8s.io/client-go/applyconfigurations/certificates/v1alpha1
 k8s.io/client-go/applyconfigurations/certificates/v1beta1
 k8s.io/client-go/kubernetes/typed/certificates/v1alpha1
-k8s.io/client-go/applyconfigurations/coordination/v1
+k8s.io/client-go/kubernetes/typed/certificates/v1
+k8s.io/client-go/applyconfigurations/apps/v1
+k8s.io/client-go/applyconfigurations/apps/v1beta1
+k8s.io/client-go/applyconfigurations/apps/v1beta2
+k8s.io/client-go/applyconfigurations/batch/v1
+k8s.io/client-go/kubernetes/typed/apps/v1
+k8s.io/client-go/kubernetes/typed/apps/v1beta1
+k8s.io/client-go/kubernetes/typed/batch/v1
+k8s.io/client-go/kubernetes/typed/apps/v1beta2
+k8s.io/client-go/applyconfigurations/batch/v1beta1
 k8s.io/client-go/kubernetes/typed/certificates/v1beta1
-k8s.io/client-go/kubernetes/typed/coordination/v1
+k8s.io/client-go/applyconfigurations/coordination/v1
+k8s.io/client-go/kubernetes/typed/batch/v1beta1
 k8s.io/client-go/applyconfigurations/coordination/v1alpha2
+k8s.io/client-go/kubernetes/typed/coordination/v1
 k8s.io/client-go/applyconfigurations/coordination/v1beta1
-k8s.io/client-go/kubernetes/typed/coordination/v1alpha2
-k8s.io/client-go/kubernetes/typed/coordination/v1beta1
-k8s.io/client-go/tools/reference
 k8s.io/client-go/kubernetes/typed/core/v1
 k8s.io/client-go/applyconfigurations/discovery/v1
-k8s.io/client-go/kubernetes/typed/discovery/v1
+k8s.io/client-go/kubernetes/typed/coordination/v1alpha2
+k8s.io/client-go/kubernetes/typed/coordination/v1beta1
 k8s.io/client-go/applyconfigurations/discovery/v1beta1
-k8s.io/client-go/kubernetes/typed/discovery/v1beta1
+k8s.io/client-go/kubernetes/typed/discovery/v1
 k8s.io/client-go/applyconfigurations/events/v1
-k8s.io/client-go/kubernetes/typed/events/v1
 k8s.io/client-go/applyconfigurations/events/v1beta1
-k8s.io/client-go/kubernetes/typed/events/v1beta1
+k8s.io/client-go/kubernetes/typed/discovery/v1beta1
 k8s.io/client-go/applyconfigurations/extensions/v1beta1
-k8s.io/client-go/applyconfigurations/flowcontrol/v1
-k8s.io/client-go/kubernetes/typed/flowcontrol/v1
-k8s.io/client-go/kubernetes/typed/extensions/v1beta1
+k8s.io/client-go/kubernetes/typed/events/v1
+k8s.io/client-go/kubernetes/typed/events/v1beta1
 k8s.io/client-go/applyconfigurations/flowcontrol/v1beta1
+k8s.io/client-go/applyconfigurations/flowcontrol/v1
+k8s.io/client-go/kubernetes/typed/extensions/v1beta1
 k8s.io/client-go/kubernetes/typed/flowcontrol/v1beta1
+k8s.io/client-go/kubernetes/typed/flowcontrol/v1
 k8s.io/client-go/applyconfigurations/flowcontrol/v1beta2
 k8s.io/client-go/applyconfigurations/flowcontrol/v1beta3
+k8s.io/client-go/applyconfigurations/lifecycle/v1alpha1
+k8s.io/client-go/applyconfigurations/networking/v1
 k8s.io/client-go/kubernetes/typed/flowcontrol/v1beta2
 k8s.io/client-go/kubernetes/typed/flowcontrol/v1beta3
-k8s.io/client-go/applyconfigurations/networking/v1
+k8s.io/client-go/kubernetes/typed/lifecycle/v1alpha1
 k8s.io/client-go/applyconfigurations/networking/v1beta1
-k8s.io/client-go/kubernetes/typed/networking/v1beta1
-k8s.io/client-go/kubernetes/typed/networking/v1
 k8s.io/client-go/applyconfigurations/node/v1
+k8s.io/client-go/kubernetes/typed/networking/v1
 k8s.io/client-go/applyconfigurations/node/v1alpha1
 k8s.io/client-go/kubernetes/typed/node/v1
-k8s.io/client-go/applyconfigurations/node/v1beta1
 k8s.io/client-go/kubernetes/typed/node/v1alpha1
+k8s.io/client-go/kubernetes/typed/networking/v1beta1
+k8s.io/client-go/applyconfigurations/node/v1beta1
 k8s.io/client-go/applyconfigurations/policy/v1
-k8s.io/client-go/kubernetes/typed/node/v1beta1
 k8s.io/client-go/applyconfigurations/policy/v1beta1
+k8s.io/client-go/kubernetes/typed/node/v1beta1
 k8s.io/client-go/kubernetes/typed/policy/v1
-k8s.io/client-go/applyconfigurations/rbac/v1
 k8s.io/client-go/kubernetes/typed/policy/v1beta1
+k8s.io/client-go/applyconfigurations/rbac/v1
 k8s.io/client-go/applyconfigurations/rbac/v1alpha1
-k8s.io/client-go/kubernetes/typed/rbac/v1
-k8s.io/client-go/kubernetes/typed/rbac/v1alpha1
 k8s.io/client-go/applyconfigurations/rbac/v1beta1
 k8s.io/client-go/applyconfigurations/resource/v1
+k8s.io/client-go/kubernetes/typed/rbac/v1
+k8s.io/client-go/kubernetes/typed/rbac/v1alpha1
 k8s.io/client-go/kubernetes/typed/rbac/v1beta1
-k8s.io/client-go/kubernetes/typed/resource/v1
 k8s.io/client-go/applyconfigurations/resource/v1alpha3
 k8s.io/client-go/applyconfigurations/resource/v1beta1
-k8s.io/client-go/kubernetes/typed/resource/v1alpha3
+k8s.io/client-go/kubernetes/typed/resource/v1
 k8s.io/client-go/applyconfigurations/resource/v1beta2
+k8s.io/client-go/kubernetes/typed/resource/v1alpha3
 k8s.io/client-go/kubernetes/typed/resource/v1beta1
 k8s.io/client-go/applyconfigurations/scheduling/v1
-k8s.io/client-go/kubernetes/typed/resource/v1beta2
+k8s.io/client-go/kubernetes/typed/scheduling/v1alpha3
 k8s.io/client-go/kubernetes/typed/scheduling/v1
-k8s.io/client-go/applyconfigurations/scheduling/v1alpha2
 k8s.io/client-go/applyconfigurations/scheduling/v1beta1
-k8s.io/client-go/kubernetes/typed/scheduling/v1alpha2
-k8s.io/client-go/kubernetes/typed/scheduling/v1beta1
 k8s.io/client-go/applyconfigurations/storage/v1
 k8s.io/client-go/applyconfigurations/storage/v1alpha1
+k8s.io/client-go/kubernetes/typed/resource/v1beta2
 k8s.io/client-go/kubernetes/typed/storage/v1alpha1
+k8s.io/client-go/kubernetes/typed/scheduling/v1beta1
 k8s.io/client-go/kubernetes/typed/storage/v1
 k8s.io/client-go/applyconfigurations/storage/v1beta1
+k8s.io/client-go/applyconfigurations/storagemigration/v1
 k8s.io/client-go/applyconfigurations/storagemigration/v1beta1
-k8s.io/client-go/kubernetes/typed/storage/v1beta1
+k8s.io/client-go/kubernetes/typed/storagemigration/v1
 k8s.io/client-go/kubernetes/typed/storagemigration/v1beta1
-k8s.io/apimachinery/pkg/apis/meta/v1beta1
-k8s.io/apimachinery/pkg/util/cache
-github.com/pmezard/go-difflib/difflib
-text/tabwriter
-k8s.io/client-go/kubernetes
-k8s.io/apimachinery/pkg/util/diff
-k8s.io/client-go/tools/cache/synctrack
-k8s.io/apimachinery/pkg/apis/meta/internalversion
-k8s.io/client-go/tools/pager
-k8s.io/client-go/util/consistencydetector
-k8s.io/apimachinery/pkg/apis/meta/internalversion/validation
-k8s.io/client-go/util/watchlist
-k8s.io/utils/buffer
-k8s.io/utils/trace
-k8s.io/client-go/tools/cache
-github.com/evanphx/json-patch/v5/internal/json
-github.com/evanphx/json-patch/v5
-k8s.io/apimachinery/pkg/apis/meta/internalversion/scheme
-k8s.io/client-go/metadata
-k8s.io/client-go/dynamic
+github.com/prometheus/client_golang/prometheus
+k8s.io/client-go/kubernetes/typed/storage/v1beta1
 k8s.io/client-go/restmapper
-sigs.k8s.io/controller-runtime/pkg/log
+sigs.k8s.io/controller-runtime/pkg/client/internal/consistencyhandler
+sigs.k8s.io/controller-runtime/pkg/client/internal/writebarrier
 sigs.k8s.io/controller-runtime/pkg/client/apiutil
+sigs.k8s.io/controller-runtime/pkg/log
+k8s.io/client-go/listers
+k8s.io/client-go/listers/admissionregistration/v1
+k8s.io/client-go/listers/admissionregistration/v1alpha1
+k8s.io/client-go/listers/admissionregistration/v1beta1
+k8s.io/client-go/listers/apiserverinternal/v1alpha1
+k8s.io/client-go/kubernetes
+k8s.io/client-go/listers/apps/v1
+k8s.io/client-go/listers/apps/v1beta1
+k8s.io/client-go/listers/apps/v1beta2
+k8s.io/client-go/listers/autoscaling/v1
+k8s.io/client-go/listers/autoscaling/v2
+k8s.io/client-go/listers/batch/v1
+k8s.io/client-go/listers/batch/v1beta1
+k8s.io/client-go/listers/certificates/v1
+k8s.io/client-go/listers/certificates/v1alpha1
+k8s.io/client-go/listers/certificates/v1beta1
+k8s.io/client-go/listers/coordination/v1
+k8s.io/client-go/listers/coordination/v1alpha2
+k8s.io/client-go/listers/coordination/v1beta1
+k8s.io/client-go/listers/core/v1
+k8s.io/client-go/listers/discovery/v1
+k8s.io/client-go/listers/discovery/v1beta1
+k8s.io/client-go/listers/events/v1
+k8s.io/client-go/listers/events/v1beta1
+k8s.io/client-go/informers/internalinterfaces
+k8s.io/client-go/listers/extensions/v1beta1
+k8s.io/client-go/listers/flowcontrol/v1
+k8s.io/client-go/listers/flowcontrol/v1beta1
+k8s.io/client-go/listers/flowcontrol/v1beta2
+k8s.io/client-go/listers/flowcontrol/v1beta3
+k8s.io/client-go/listers/lifecycle/v1alpha1
+k8s.io/client-go/listers/networking/v1
+k8s.io/client-go/listers/networking/v1beta1
+k8s.io/client-go/listers/node/v1
+k8s.io/client-go/listers/node/v1alpha1
+k8s.io/client-go/listers/node/v1beta1
+k8s.io/client-go/listers/policy/v1
+k8s.io/client-go/listers/policy/v1beta1
+k8s.io/client-go/listers/rbac/v1
+k8s.io/client-go/listers/rbac/v1alpha1
+k8s.io/client-go/listers/rbac/v1beta1
+k8s.io/client-go/informers/admissionregistration/v1
+k8s.io/client-go/informers/admissionregistration/v1alpha1
+k8s.io/client-go/informers/admissionregistration/v1beta1
+k8s.io/client-go/informers/apiserverinternal/v1alpha1
+k8s.io/client-go/informers/apiserverinternal
+k8s.io/client-go/informers/apps/v1
+k8s.io/client-go/informers/apps/v1beta1
+k8s.io/client-go/informers/admissionregistration
+k8s.io/client-go/informers/apps/v1beta2
+k8s.io/client-go/informers/autoscaling/v1
+k8s.io/client-go/informers/autoscaling/v2
+k8s.io/client-go/informers/batch/v1
+k8s.io/client-go/informers/batch/v1beta1
+k8s.io/client-go/informers/autoscaling
+k8s.io/client-go/informers/apps
+k8s.io/client-go/informers/certificates/v1
+k8s.io/client-go/informers/batch
+k8s.io/client-go/informers/certificates/v1alpha1
+k8s.io/client-go/informers/certificates/v1beta1
+k8s.io/client-go/informers/coordination/v1
+k8s.io/client-go/informers/coordination/v1alpha2
+k8s.io/client-go/informers/coordination/v1beta1
+k8s.io/client-go/informers/core/v1
+k8s.io/client-go/informers/discovery/v1
+k8s.io/client-go/informers/certificates
+k8s.io/client-go/informers/coordination
+k8s.io/client-go/informers/discovery/v1beta1
+k8s.io/client-go/informers/events/v1
+k8s.io/client-go/informers/events/v1beta1
+k8s.io/client-go/informers/discovery
+k8s.io/client-go/informers/extensions/v1beta1
+k8s.io/client-go/informers/events
+k8s.io/client-go/informers/flowcontrol/v1
+k8s.io/client-go/informers/flowcontrol/v1beta1
+k8s.io/client-go/informers/core
+k8s.io/client-go/informers/extensions
+k8s.io/client-go/informers/flowcontrol/v1beta2
+k8s.io/client-go/informers/flowcontrol/v1beta3
+k8s.io/client-go/informers/lifecycle/v1alpha1
+k8s.io/client-go/informers/networking/v1
+k8s.io/client-go/informers/networking/v1beta1
+k8s.io/client-go/informers/flowcontrol
+k8s.io/client-go/informers/lifecycle
+k8s.io/client-go/informers/node/v1
+k8s.io/client-go/informers/node/v1alpha1
+k8s.io/client-go/informers/node/v1beta1
+k8s.io/client-go/informers/networking
+k8s.io/client-go/informers/policy/v1
+k8s.io/client-go/informers/policy/v1beta1
+k8s.io/client-go/informers/node
+k8s.io/client-go/informers/rbac/v1
+k8s.io/client-go/informers/rbac/v1alpha1
+k8s.io/client-go/informers/rbac/v1beta1
+k8s.io/client-go/informers/policy
+k8s.io/client-go/listers/resource/v1
+k8s.io/client-go/listers/resource/v1alpha3
+k8s.io/client-go/informers/resource/v1
+k8s.io/client-go/informers/resource/v1alpha3
+k8s.io/client-go/listers/resource/v1beta1
+k8s.io/client-go/informers/resource/v1beta1
+k8s.io/client-go/informers/rbac
+k8s.io/client-go/listers/resource/v1beta2
+k8s.io/client-go/listers/scheduling/v1
+k8s.io/client-go/informers/scheduling/v1
+k8s.io/client-go/informers/resource/v1beta2
+k8s.io/client-go/listers/scheduling/v1alpha3
+k8s.io/client-go/listers/scheduling/v1beta1
+k8s.io/client-go/informers/scheduling/v1alpha3
+k8s.io/client-go/informers/scheduling/v1beta1
+k8s.io/client-go/listers/storage/v1
+k8s.io/client-go/informers/storage/v1
+k8s.io/client-go/listers/storage/v1alpha1
+k8s.io/client-go/informers/storage/v1alpha1
+k8s.io/client-go/informers/resource
+k8s.io/client-go/informers/scheduling
+k8s.io/client-go/listers/storage/v1beta1
+k8s.io/client-go/informers/storage/v1beta1
+k8s.io/client-go/listers/storagemigration/v1
+k8s.io/client-go/informers/storagemigration/v1
+k8s.io/client-go/listers/storagemigration/v1beta1
+k8s.io/client-go/informers/storagemigration/v1beta1
+k8s.io/client-go/tools/leaderelection/resourcelock
 net/http/cookiejar
 github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/apis/k8s.cni.cncf.io/v1
-github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned/scheme
-sigs.k8s.io/controller-runtime/pkg/client
-github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned/typed/k8s.cni.cncf.io/v1
-github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned
+k8s.io/client-go/informers/storagemigration
 github.com/noironetworks/aci-containers/pkg/aaepmonitor/apis/aci.attachmentmonitor/v1
+github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/aaepmonitor/applyconfiguration/aci.attachmentmonitor/v1
 github.com/noironetworks/aci-containers/pkg/aaepmonitor/clientset/versioned/scheme
+github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned/typed/k8s.cni.cncf.io/v1
 github.com/noironetworks/aci-containers/pkg/aaepmonitor/clientset/versioned/typed/aci.attachmentmonitor/v1
+github.com/k8snetworkplumbingwg/network-attachment-definition-client/pkg/client/clientset/versioned
+k8s.io/client-go/informers/storage
 github.com/noironetworks/aci-containers/pkg/aaepmonitor/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/util
 github.com/noironetworks/aci-containers/pkg/accprovisioninput/apis/aci.ctrl/v1alpha1
+github.com/noironetworks/aci-containers/pkg/acicontainersoperator/apis/aci.ctrl/v1alpha1
 github.com/noironetworks/aci-containers/pkg/accprovisioninput/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/accprovisioninput/clientset/versioned/typed/aci.ctrl/v1alpha1
-github.com/noironetworks/aci-containers/pkg/accprovisioninput/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/acicontainersoperator/apis/aci.ctrl/v1alpha1
 github.com/noironetworks/aci-containers/pkg/acicontainersoperator/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/acicontainersoperator/clientset/versioned/typed/aci.ctrl/v1alpha1
-github.com/noironetworks/aci-containers/pkg/acicontainersoperator/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/apicapi
 github.com/noironetworks/aci-containers/pkg/erspanpolicy/apis/aci.erspan/v1alpha
+github.com/noironetworks/aci-containers/pkg/accprovisioninput/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/acicontainersoperator/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/erspanpolicy/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/erspanpolicy/clientset/versioned/typed/aci.erspan/v1alpha
-github.com/noironetworks/aci-containers/pkg/erspanpolicy/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/fabricattachment/applyconfiguration/aci.fabricattachment/v1
+github.com/noironetworks/aci-containers/pkg/erspanpolicy/clientset/versioned/typed/aci.erspan/v1alpha
 github.com/noironetworks/aci-containers/pkg/fabricattachment/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/fabricattachment/clientset/versioned/typed/aci.fabricattachment/v1
-github.com/noironetworks/aci-containers/pkg/fabricattachment/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/erspanpolicy/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/hpp/apis/aci.hpp/v1
+k8s.io/client-go/informers
 github.com/noironetworks/aci-containers/pkg/hpp/applyconfiguration/aci.hpp/v1
+github.com/noironetworks/aci-containers/pkg/fabricattachment/clientset/versioned/typed/aci.fabricattachment/v1
 github.com/noironetworks/aci-containers/pkg/hpp/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/index
 github.com/noironetworks/aci-containers/pkg/hpp/clientset/versioned/typed/aci.hpp/v1
 github.com/noironetworks/aci-containers/pkg/ipam
-github.com/noironetworks/aci-containers/pkg/istiocrd/apis/aci.istio/v1
+github.com/noironetworks/aci-containers/pkg/fabricattachment/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/hpp/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/istiocrd/apis/aci.istio/v1
 github.com/noironetworks/aci-containers/pkg/istiocrd/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/metadata
-github.com/noironetworks/aci-containers/pkg/istiocrd/clientset/versioned/typed/aci.istio/v1
 github.com/noironetworks/aci-containers/pkg/netflowpolicy/apis/aci.netflow/v1alpha
-github.com/noironetworks/aci-containers/pkg/istiocrd/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned/typed/aci.netflow/v1alpha
+github.com/noironetworks/aci-containers/pkg/istiocrd/clientset/versioned/typed/aci.istio/v1
 github.com/noironetworks/aci-containers/pkg/proactiveconf/apis/aci.pc/v1
-github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned/scheme
 github.com/noironetworks/aci-containers/pkg/proactiveconf/applyconfiguration/aci.pc/v1
+github.com/noironetworks/aci-containers/pkg/istiocrd/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned/typed/aci.netflow/v1alpha
 github.com/noironetworks/aci-containers/pkg/proactiveconf/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/qospolicy/apis/aci.qos/v1
 github.com/noironetworks/aci-containers/pkg/proactiveconf/clientset/versioned/typed/aci.pc/v1
-github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned/scheme
-github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned/typed/aci.qos/v1
+github.com/noironetworks/aci-containers/pkg/qospolicy/apis/aci.qos/v1
+github.com/noironetworks/aci-containers/pkg/netflowpolicy/clientset/versioned
 github.com/noironetworks/aci-containers/pkg/proactiveconf/clientset/versioned
-github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned
+github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned/scheme
 github.com/openshift/api/config/v1
+github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned/typed/aci.qos/v1
 github.com/gogo/protobuf/proto
+github.com/noironetworks/aci-containers/pkg/qospolicy/clientset/versioned
+github.com/yl2chen/cidranger/net
+github.com/yl2chen/cidranger
+k8s.io/apiextensions-apiserver/pkg/apis/apiextensions
+k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1
 github.com/openshift/api/operator/v1
+k8s.io/client-go/tools/leaderelection
+k8s.io/apiextensions-apiserver/pkg/client/applyconfiguration/internal
+k8s.io/apiextensions-apiserver/pkg/client/applyconfiguration/apiextensions/v1
+k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1beta1
 github.com/openshift/api/route/v1
+encoding/csv
+github.com/spf13/pflag
 github.com/openshift/client-go/route/clientset/versioned/scheme
 github.com/openshift/client-go/route/clientset/versioned/typed/route/v1
 github.com/openshift/client-go/route/clientset/versioned
-github.com/yl2chen/cidranger/net
-k8s.io/apiextensions-apiserver/pkg/apis/apiextensions
-github.com/yl2chen/cidranger
-encoding/csv
-k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1
-k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1beta1
-github.com/spf13/pflag
-k8s.io/apiextensions-apiserver/pkg/client/applyconfiguration/apiextensions/v1
-k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset/scheme
-k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset/typed/apiextensions/v1
 k8s.io/client-go/tools/auth
 k8s.io/client-go/tools/clientcmd/api/v1
+k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset/scheme
 k8s.io/client-go/tools/clientcmd/api/latest
+k8s.io/apiextensions-apiserver/pkg/client/clientset/clientset/typed/apiextensions/v1
 k8s.io/client-go/util/homedir
 k8s.io/client-go/tools/internal/events
 k8s.io/client-go/tools/record/util
@@ -1174,484 +889,115 @@ k8s.io/utils/lru
 k8s.io/client-go/tools/record
 k8s.io/client-go/tools/clientcmd
 k8s.io/kubectl/pkg/util
-k8s.io/apimachinery/pkg/util/rand
 github.com/blang/semver/v4
-expvar
-github.com/beorn7/perks/quantile
-github.com/cespare/xxhash/v2
-google.golang.org/protobuf/types/known/timestamppb
-github.com/prometheus/client_model/go
-runtime/metrics
-google.golang.org/protobuf/encoding/protodelim
-github.com/prometheus/procfs/internal/fs
-github.com/prometheus/procfs/internal/util
-github.com/prometheus/common/model
-github.com/prometheus/procfs
-github.com/prometheus/client_golang/prometheus/internal
-github.com/prometheus/common/expfmt
 github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil/header
-github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil
+sigs.k8s.io/controller-runtime/pkg/metrics
 github.com/prometheus/client_golang/prometheus/promhttp/internal
 go.opentelemetry.io/otel/attribute/internal
+github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil
 go.opentelemetry.io/otel/attribute/internal/xxhash
-go.opentelemetry.io/otel/attribute
-go.opentelemetry.io/otel/codes
-go.opentelemetry.io/otel/semconv/v1.40.0
-github.com/prometheus/client_golang/prometheus
-go.opentelemetry.io/otel/trace/internal/telemetry
-go.opentelemetry.io/otel/trace
-k8s.io/component-base/metrics/api/v1
-k8s.io/component-base/version
-database/sql
 github.com/prometheus/client_golang/prometheus/promhttp
+go.opentelemetry.io/otel/attribute
+sigs.k8s.io/controller-runtime/pkg/client
+go.opentelemetry.io/otel/codes
+go.opentelemetry.io/otel/trace/internal/telemetry
+k8s.io/component-base/metrics/api/v1
 k8s.io/component-base/metrics/prometheusextension
-github.com/prometheus/client_golang/prometheus/collectors
+k8s.io/component-base/version
+go.opentelemetry.io/otel/semconv/v1.43.0
+database/sql
+k8s.io/apimachinery/pkg/util/rand
 k8s.io/client-go/util/retry
+k8s.io/component-helpers/resource
 k8s.io/kubernetes/pkg/apis/core
+github.com/prometheus/client_golang/prometheus/collectors
+go.opentelemetry.io/otel/trace
+k8s.io/kubernetes/pkg/api/legacyscheme
+github.com/noironetworks/aci-containers/pkg/util
+k8s.io/kubernetes/pkg/api/v1/service
+github.com/opencontainers/go-digest
+github.com/distribution/reference
 k8s.io/component-base/metrics
+github.com/robfig/cron/v3
+k8s.io/kubernetes/pkg/util/parsers
+k8s.io/component-helpers/node/util/sysctl
+k8s.io/component-helpers/scheduling/corev1/nodeaffinity
+k8s.io/component-helpers/scheduling/corev1
+k8s.io/kubelet/pkg/apis
+k8s.io/kubernetes/pkg/fieldpath
+k8s.io/kubernetes/pkg/capabilities
+k8s.io/kubernetes/pkg/util/hash
+sigs.k8s.io/controller-runtime/pkg/internal/log
+github.com/noironetworks/aci-containers/pkg/apicapi
+sigs.k8s.io/controller-runtime/pkg/client/config
+text/template/parse
+k8s.io/kubernetes/pkg/apis/core/helper
+k8s.io/kubernetes/pkg/apis/autoscaling
 k8s.io/component-base/metrics/legacyregistry
 k8s.io/component-base/metrics/prometheus/feature
+k8s.io/kubernetes/pkg/api/service
+k8s.io/kubernetes/pkg/apis/apps
 k8s.io/component-base/featuregate
+k8s.io/kubernetes/pkg/apis/certificates
+k8s.io/kubernetes/pkg/apis/core/pods
+k8s.io/kubernetes/pkg/util/taints
+text/template
+github.com/fsnotify/fsnotify/internal
 k8s.io/apiserver/pkg/util/feature
 k8s.io/apiextensions-apiserver/pkg/features
 k8s.io/component-base/zpages/features
-k8s.io/apiserver/pkg/features
 k8s.io/controller-manager/pkg/features
-k8s.io/kubernetes/pkg/apis/core/helper
-k8s.io/kubernetes/pkg/features
-k8s.io/kubernetes/pkg/api/legacyscheme
-k8s.io/component-helpers/resource
-k8s.io/kubernetes/pkg/api/v1/service
-k8s.io/kubernetes/pkg/apis/autoscaling
-k8s.io/kubernetes/pkg/api/v1/pod
-k8s.io/kubernetes/pkg/apis/core/v1/helper
-k8s.io/kubernetes/pkg/apis/apps
-github.com/opencontainers/go-digest
-github.com/distribution/reference
-github.com/robfig/cron/v3
-k8s.io/component-helpers/node/util/sysctl
-k8s.io/component-helpers/scheduling/corev1/nodeaffinity
-k8s.io/kubernetes/pkg/util/parsers
-k8s.io/kubernetes/pkg/apis/core/v1
-k8s.io/component-helpers/scheduling/corev1
-k8s.io/kubelet/pkg/apis
-k8s.io/kubernetes/pkg/api/service
-k8s.io/kubernetes/pkg/apis/certificates
-k8s.io/kubernetes/pkg/apis/core/helper/qos
-k8s.io/kubernetes/pkg/fieldpath
-k8s.io/kubernetes/pkg/apis/core/pods
-k8s.io/kubernetes/pkg/capabilities
-k8s.io/kubernetes/pkg/util/hash
-k8s.io/kubernetes/pkg/util/taints
-sigs.k8s.io/controller-runtime/pkg/internal/log
-sigs.k8s.io/controller-runtime/pkg/client/config
-text/template/parse
-text/template
-github.com/spf13/cobra
-k8s.io/kubernetes/pkg/apis/core/install
-k8s.io/kubernetes/pkg/apis/core/validation
-github.com/fsnotify/fsnotify/internal
 github.com/fsnotify/fsnotify
+k8s.io/apiserver/pkg/features
 github.com/mitchellh/mapstructure
+k8s.io/kubernetes/pkg/features
 github.com/sagikazarmark/slog-shim
 github.com/spf13/afero/internal/common
 github.com/spf13/afero/mem
 golang.org/x/text/runes
-github.com/spf13/afero
 html
+k8s.io/kubernetes/pkg/api/v1/pod
+k8s.io/kubernetes/pkg/apis/core/v1/helper
+k8s.io/kubernetes/pkg/apis/core/helper/qos
+github.com/spf13/cobra
+k8s.io/kubernetes/pkg/apis/core/v1
+github.com/spf13/afero
 html/template
-github.com/spf13/cast
 github.com/spf13/viper/internal/encoding
+github.com/spf13/cast
 golang.org/x/text/encoding
-golang.org/x/text/encoding/internal
-golang.org/x/text/encoding/unicode
-github.com/subosito/gotenv
-github.com/spf13/viper/internal/encoding/dotenv
 github.com/hashicorp/hcl/hcl/strconv
+golang.org/x/text/encoding/internal
 github.com/hashicorp/hcl/hcl/token
+golang.org/x/text/encoding/unicode
 github.com/hashicorp/hcl/hcl/ast
+github.com/subosito/gotenv
 github.com/hashicorp/hcl/hcl/scanner
-github.com/hashicorp/hcl/hcl/parser
 github.com/hashicorp/hcl/json/token
+github.com/hashicorp/hcl/hcl/parser
+github.com/spf13/viper/internal/encoding/dotenv
 github.com/hashicorp/hcl/json/scanner
-github.com/hashicorp/hcl/json/parser
-github.com/hashicorp/hcl
-github.com/hashicorp/hcl/hcl/printer
-github.com/spf13/viper/internal/encoding/hcl
 gopkg.in/ini.v1
-github.com/spf13/viper/internal/encoding/ini
+github.com/hashicorp/hcl/json/parser
+github.com/hashicorp/hcl/hcl/printer
+github.com/hashicorp/hcl
 github.com/magiconair/properties
-github.com/spf13/viper/internal/encoding/javaproperties
+github.com/spf13/viper/internal/encoding/hcl
 github.com/spf13/viper/internal/encoding/json
 github.com/pelletier/go-toml/v2/internal/danger
 github.com/pelletier/go-toml/v2/unstable
+github.com/spf13/viper/internal/encoding/javaproperties
+gopkg.in/yaml.v3
+github.com/spf13/viper/internal/encoding/ini
 github.com/pelletier/go-toml/v2/internal/tracker
 github.com/pelletier/go-toml/v2
 github.com/spf13/viper/internal/encoding/toml
 github.com/spf13/viper/internal/encoding/yaml
 github.com/spf13/viper
+k8s.io/kubernetes/pkg/apis/core/install
+k8s.io/kubernetes/pkg/apis/core/validation
 k8s.io/kubernetes/pkg/controller
 github.com/noironetworks/aci-containers/pkg/controller
 github.com/noironetworks/aci-containers/cmd/acikubectl/cmd
 github.com/noironetworks/aci-containers/cmd/acikubectl
 make: Leaving directory '/tmp/noironetworks/aci-containers'
-travis_time:end:2a648924:start=1788501957843712082,finish=1788502123106230228,duration=165262518146,event=script[0K[32;1mThe command "make -C . dist-static/acikubectl || travis_terminate 1" exited with 0.[0m
-travis_time:start:2afeddc2[0K$ popd
-~/build/noironetworks/acc-provision
-travis_time:end:2afeddc2:start=1788502123112992417,finish=1788502123116690763,duration=3698346,event=script[0K[32;1mThe command "popd" exited with 0.[0m
-travis_time:start:07def7dc[0K$ cp /tmp/noironetworks/aci-containers/dist-static/acikubectl provision/bin/acikubectl || travis_terminate 1
-travis_time:end:07def7dc:start=1788502123122285766,finish=1788502123232755937,duration=110470171,event=script[0K[32;1mThe command "cp /tmp/noironetworks/aci-containers/dist-static/acikubectl provision/bin/acikubectl || travis_terminate 1" exited with 0.[0m
-travis_time:start:074484e8[0K$ /tmp/cicd/travis/build-acc-provision.sh || travis_terminate 1
-++dirname /tmp/cicd/travis/build-acc-provision.sh
-+SCRIPTS_DIR=/tmp/cicd/travis
-+source /tmp/cicd/travis/globals.sh
-++set -x
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-+pushd provision
-~/build/noironetworks/acc-provision/provision ~/build/noironetworks/acc-provision
-++python3 setup.py --version
-+VERSION=6.1.2.1
-+OVERRIDE_VERSION=6.1.2.1
-+sed -i s/6.1.2.1/6.1.2.1/ setup.py
-+[[ 6.1.2.1 = \6\.\1\.\2\.\1 ]]
-+echo 'Travis tag matches release tag 6.1.2.1, preserving image tags in versions.yaml'
-Travis tag matches release tag 6.1.2.1, preserving image tags in versions.yaml
-+cat acc_provision/versions.yaml
-+grep 6.1.2.1
-    aci_containers_controller_version: 6.1.2.1.81c2369
-    aci_containers_host_version: 6.1.2.1.81c2369
-    aci_containers_operator_version: 6.1.2.1.81c2369
-    cnideploy_version: 6.1.2.1.81c2369
-    openvswitch_version: 6.1.2.1.81c2369
-    opflex_agent_version: 6.1.2.1.81c2369
-    opflex_server_version: 6.1.2.1.81c2369
-    gbp_version: 6.1.2.1.81c2369
-    aci_containers_webhook_version: 6.1.2.1.81c2369
-    aci_containers_certmanager_version: 6.1.2.1.81c2369
-    aci_containers_host_ovscni_version: 6.1.2.1.81c2369
-+exit 0
-travis_time:end:074484e8:start=1788502123239132374,finish=1788502123472837289,duration=233704915,event=script[0K[32;1mThe command "/tmp/cicd/travis/build-acc-provision.sh || travis_terminate 1" exited with 0.[0m
-travis_time:start:08908f48[0K$ pip install -U twine
-Collecting twine
-  Downloading twine-6.2.0-py3-none-any.whl.metadata (3.6 kB)
-Collecting readme-renderer>=35.0 (from twine)
-  Downloading readme_renderer-44.0-py3-none-any.whl.metadata (2.8 kB)
-Requirement already satisfied: requests>=2.20 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from twine) (2.32.5)
-Collecting requests-toolbelt!=0.9.0,>=0.8.0 (from twine)
-  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
-Requirement already satisfied: urllib3>=1.26.0 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from twine) (2.6.3)
-Collecting importlib-metadata>=3.6 (from twine)
-  Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
-Collecting keyring>=21.2.0 (from twine)
-  Downloading keyring-25.7.0-py3-none-any.whl.metadata (21 kB)
-Collecting rfc3986>=1.4.0 (from twine)
-  Downloading rfc3986-2.0.0-py2.py3-none-any.whl.metadata (6.6 kB)
-Collecting rich>=12.0.0 (from twine)
-  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
-Requirement already satisfied: packaging>=24.0 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from twine) (25.0)
-Collecting id (from twine)
-  Downloading id-1.6.1-py3-none-any.whl.metadata (5.1 kB)
-Collecting zipp>=3.20 (from importlib-metadata>=3.6->twine)
-  Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
-Collecting SecretStorage>=3.2 (from keyring>=21.2.0->twine)
-  Downloading SecretStorage-3.3.3-py3-none-any.whl.metadata (4.0 kB)
-Collecting jeepney>=0.4.2 (from keyring>=21.2.0->twine)
-  Downloading jeepney-0.9.0-py3-none-any.whl.metadata (1.2 kB)
-Collecting jaraco.classes (from keyring>=21.2.0->twine)
-  Downloading jaraco.classes-3.4.0-py3-none-any.whl.metadata (2.6 kB)
-Collecting jaraco.functools (from keyring>=21.2.0->twine)
-  Downloading jaraco_functools-4.4.0-py3-none-any.whl.metadata (3.0 kB)
-Collecting jaraco.context (from keyring>=21.2.0->twine)
-  Downloading jaraco_context-6.1.1-py3-none-any.whl.metadata (4.3 kB)
-Collecting nh3>=0.2.14 (from readme-renderer>=35.0->twine)
-  Downloading nh3-0.3.7-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.0 kB)
-Collecting docutils>=0.21.2 (from readme-renderer>=35.0->twine)
-  Downloading docutils-0.23-py3-none-any.whl.metadata (15 kB)
-Requirement already satisfied: Pygments>=2.5.1 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from readme-renderer>=35.0->twine) (2.19.2)
-Requirement already satisfied: charset_normalizer<4,>=2 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from requests>=2.20->twine) (3.5.1)
-Requirement already satisfied: idna<4,>=2.5 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from requests>=2.20->twine) (3.19)
-Requirement already satisfied: certifi>=2017.4.17 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from requests>=2.20->twine) (2025.10.5)
-Collecting markdown-it-py>=2.2.0 (from rich>=12.0.0->twine)
-  Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
-Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.0.0->twine)
-  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
-Requirement already satisfied: cryptography>=2.0 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from SecretStorage>=3.2->keyring>=21.2.0->twine) (50.0.1)
-Requirement already satisfied: cffi>=2.0.0 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from cryptography>=2.0->SecretStorage>=3.2->keyring>=21.2.0->twine) (2.0.0)
-Requirement already satisfied: typing-extensions>=4.13.2 in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from cryptography>=2.0->SecretStorage>=3.2->keyring>=21.2.0->twine) (4.15.0)
-Requirement already satisfied: pycparser in /home/travis/virtualenv/python3.9.24/lib/python3.9/site-packages (from cffi>=2.0.0->cryptography>=2.0->SecretStorage>=3.2->keyring>=21.2.0->twine) (2.23)
-Collecting more-itertools (from jaraco.classes->keyring>=21.2.0->twine)
-  Downloading more_itertools-10.8.0-py3-none-any.whl.metadata (39 kB)
-Collecting backports.tarfile (from jaraco.context->keyring>=21.2.0->twine)
-  Downloading backports.tarfile-1.2.0-py3-none-any.whl.metadata (2.0 kB)
-Downloading twine-6.2.0-py3-none-any.whl (42 kB)
-Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
-Downloading keyring-25.7.0-py3-none-any.whl (39 kB)
-Downloading jeepney-0.9.0-py3-none-any.whl (49 kB)
-Downloading readme_renderer-44.0-py3-none-any.whl (13 kB)
-Downloading docutils-0.23-py3-none-any.whl (634 kB)
-Downloading nh3-0.3.7-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (832 kB)
-Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
-Downloading rfc3986-2.0.0-py2.py3-none-any.whl (31 kB)
-Downloading rich-15.0.0-py3-none-any.whl (310 kB)
-Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
-Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
-Downloading SecretStorage-3.3.3-py3-none-any.whl (15 kB)
-Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
-Downloading id-1.6.1-py3-none-any.whl (14 kB)
-Downloading jaraco.classes-3.4.0-py3-none-any.whl (6.8 kB)
-Downloading jaraco_context-6.1.1-py3-none-any.whl (7.0 kB)
-Downloading backports.tarfile-1.2.0-py3-none-any.whl (30 kB)
-Downloading jaraco_functools-4.4.0-py3-none-any.whl (10 kB)
-Downloading more_itertools-10.8.0-py3-none-any.whl (69 kB)
-Installing collected packages: zipp, rfc3986, nh3, more-itertools, mdurl, jeepney, id, docutils, backports.tarfile, requests-toolbelt, readme-renderer, markdown-it-py, jaraco.functools, jaraco.context, jaraco.classes, importlib-metadata, SecretStorage, rich, keyring, twine
-Successfully installed SecretStorage-3.3.3 backports.tarfile-1.2.0 docutils-0.23 id-1.6.1 importlib-metadata-8.7.1 jaraco.classes-3.4.0 jaraco.context-6.1.1 jaraco.functools-4.4.0 jeepney-0.9.0 keyring-25.7.0 markdown-it-py-3.0.0 mdurl-0.1.2 more-itertools-10.8.0 nh3-0.3.7 readme-renderer-44.0 requests-toolbelt-1.0.0 rfc3986-2.0.0 rich-15.0.0 twine-6.2.0 zipp-3.23.1
-travis_time:end:08908f48:start=1788502123480223395,finish=1788502127339923560,duration=3859700165,event=script[0K[32;1mThe command "pip install -U twine" exited with 0.[0m
-travis_time:start:04e32e9e[0K$ /tmp/cicd/travis/push-to-pypi.sh
-++dirname /tmp/cicd/travis/push-to-pypi.sh
-+SCRIPTS_DIR=/tmp/cicd/travis
-+source /tmp/cicd/travis/globals.sh
-++set -x
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-+TEST_PYPI_RELEASE_HINT='release to test.pypi.org'
-+PYPI_RELEASE_HINT='release to pypi.org'
-++git show -s --format=%B 6.1.2.1
-++grep -i 'release to test.pypi.org'
-+TEST_PYPI_RELEASE='ACI Release 6.1.2.1 Created by Job b1b8fe1 Build 82 on Date 090426 (MM/DD/YY) for release to test.pypi.org'
-++git show -s --format=%B 6.1.2.1
-++grep -i 'release to pypi.org'
-+PYPI_RELEASE=
-+[[ -z ACI Release 6.1.2.1 Created by Job b1b8fe1 Build 82 on Date 090426 (MM/DD/YY) for release to test.pypi.org ]]
-++grep -i B6878A5BBF81C515428FA14E4CA0BB04A10CDFE1
-++git tag -v 6.1.2.1
-+SIGNED_RELEASE=
-++git tag -v 6.1.2.1
-++grep -i sumitnaiksatam@gmail.com
-+SIGNED_EMAIL=
-+'[' -n '' ']'
-+pushd provision
-~/build/noironetworks/acc-provision/provision ~/build/noironetworks/acc-provision
-+python setup.py --description
-Tool to provision ACI for ACI Containers Controller  Build info: Git commit ID: 7aa7b44f103b2f19261d6cfca9d78ab6560dd292 Build time: 09-04-2026.06:08:47.UTC 
-+WHEEL_NAME=acc_provision-6.1.2.1.tar.gz
-+TAG_NAME=6.1.2.1
-+DEV_WHEEL_NAME=acc_provision-6.1.2.1.dev11787.tar.gz
-+DEV_TAG_NAME=6.1.2.1.dev11787
-+TWINE_UPLOAD=true
-+'[' -n '' ']'
-+'[' -n 'ACI Release 6.1.2.1 Created by Job b1b8fe1 Build 82 on Date 090426 (MM/DD/YY) for release to test.pypi.org' ']'
-+[[ noiro-generic == \n\o\i\r\o\-\t\a\g\g\e\r ]]
-+[[ noiro-generic == \n\o\i\r\o\-\g\e\n\e\r\i\c ]]
-+VERSION=6.1.2.1
-+OVERRIDE_VERSION=6.1.2.1.dev11787
-+sed -i s/6.1.2.1/6.1.2.1.dev11787/ setup.py
-+sed -i 's/6.1.2.1.81c2369.*$/6.1.2.1.81c2369.z/' acc_provision/versions.yaml
-+python setup.py sdist
-running sdist
-running egg_info
-writing acc_provision.egg-info/PKG-INFO
-writing dependency_links to acc_provision.egg-info/dependency_links.txt
-writing entry points to acc_provision.egg-info/entry_points.txt
-writing requirements to acc_provision.egg-info/requires.txt
-writing top-level names to acc_provision.egg-info/top_level.txt
-reading manifest file 'acc_provision.egg-info/SOURCES.txt'
-reading manifest template 'MANIFEST.in'
-writing manifest file 'acc_provision.egg-info/SOURCES.txt'
-running check
-creating acc_provision-6.1.2.1.dev11787
-creating acc_provision-6.1.2.1.dev11787/acc_provision
-creating acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-creating acc_provision-6.1.2.1.dev11787/acc_provision/templates
-creating acc_provision-6.1.2.1.dev11787/bin
-creating acc_provision-6.1.2.1.dev11787/debian
-creating acc_provision-6.1.2.1.dev11787/debian/source
-creating acc_provision-6.1.2.1.dev11787/gitversion
-creating acc_provision-6.1.2.1.dev11787/rpm
-copying files to acc_provision-6.1.2.1.dev11787...
-copying MANIFEST.in -> acc_provision-6.1.2.1.dev11787
-copying README.md -> acc_provision-6.1.2.1.dev11787
-copying setup.py -> acc_provision-6.1.2.1.dev11787
-copying acc_provision/RELEASE-VERSION -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/__init__.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/acc_provision.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/acc_retrieve_cert.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/aci_set_service_bd_routing_disable_yes.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/apic_provision.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/fake_apic.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/flavors.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/test_main.py -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision/versions.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision
-copying acc_provision.egg-info/PKG-INFO -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/SOURCES.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/dependency_links.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/entry_points.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/not-zip-safe -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/requires.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision.egg-info/top_level.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-copying acc_provision/templates/99-master-kubelet-node-ip.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/99-worker-kubelet-node-ip.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/99-worker-kubelet-node-port.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/__init__.py -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/acc-provision-configmap.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/acc-provision-crd.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-containers.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-13.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-17.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-18.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-20.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-21.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-3-24.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-4-13.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-4-16.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-4-20.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-4-6.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-4-9.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-5-11.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-5-13.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-5-14.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-5-3.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-5-6.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-0.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-10.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-2.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-3.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-5.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-6-6.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-7-1.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-7-2.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-7-7.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster-1-8-3.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-network-provider-cluster.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-operators-configmap.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-operators-cr.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-operators-crd.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/aci-operators.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/apic.json -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/bridge-cni-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/calico-bgp-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/calico-bgp-peer.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/calico-node.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/calico-provision-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/calicoctl.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/chained-mode-provision-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/cilium.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/cluster-network-03-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/custom-resources-aci-calico.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/dpu-containers.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/provision-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/tigera-operator.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying acc_provision/templates/vmm-lite-provision-config.yaml -> acc_provision-6.1.2.1.dev11787/acc_provision/templates
-copying bin/acikubectl -> acc_provision-6.1.2.1.dev11787/bin
-copying debian/.gitignore -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/build-deb.sh -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/changelog.in -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/compat -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/control -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/copyright -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/dirs -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/install -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/rules -> acc_provision-6.1.2.1.dev11787/debian
-copying debian/source/format -> acc_provision-6.1.2.1.dev11787/debian/source
-copying gitversion/__init__.py -> acc_provision-6.1.2.1.dev11787/gitversion
-copying gitversion/gitversion.py -> acc_provision-6.1.2.1.dev11787/gitversion
-copying rpm/acc-provision.spec.in -> acc_provision-6.1.2.1.dev11787/rpm
-copying rpm/build-rpm.sh -> acc_provision-6.1.2.1.dev11787/rpm
-copying acc_provision.egg-info/SOURCES.txt -> acc_provision-6.1.2.1.dev11787/acc_provision.egg-info
-Writing acc_provision-6.1.2.1.dev11787/setup.cfg
-creating dist
-Creating tar archive
-removing 'acc_provision-6.1.2.1.dev11787' (and everything under it)
-+twine upload --repository testpypi -u [secure] -p [secure] dist/acc_provision-6.1.2.1.dev11787.tar.gz
-Uploading distributions to https://test.pypi.org/legacy/
-Uploading acc_provision-6.1.2.1.dev11787.tar.gz
-[?25l[2K[35m  0%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/10.6 MB[0m • [36m--:--[0m • [31m?[0m[2K[35m  0%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/10.6 MB[0m • [36m--:--[0m • [31m?[0m[2K[35m 35%[0m [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3.8/10.6 MB[0m • [36m00:01[0m • [31m46.4 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m[2K[35m100%[0m [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10.6/10.6 MB[0m • [33m00:00[0m • [31m62.8 MB/s[0m
-[?25h
-[32mView at:[0m
-https://test.pypi.org/project/acc-provision/6.1.2.1.dev11787/
-+'[' 0 -ne 0 ']'
-+/tmp/cicd/travis/push-to-cicd-status.sh https://test.pypi.org/project/acc-provision/6.1.2.1.dev11787/#files 6.1.2.1.dev11787 false true
-++dirname /tmp/cicd/travis/push-to-cicd-status.sh
-+SCRIPTS_DIR=/tmp/cicd/travis
-+source /tmp/cicd/travis/globals.sh
-++set -x
-++RELEASE_TAG=6.1.2.1
-++export RELEASE_TAG
-+++date +%m%d%y
-++DATE_TAG=090426
-++TRAVIS_TAG_WITH_UPSTREAM_ID=6.1.2.1.81c2369
-++TRAVIS_TAG_WITH_UPSTREAM_ID_DATE_TRAVIS_BUILD_NUMBER=6.1.2.1.81c2369.090426.11787
-++IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_TAG=6.1.2.1.81c2369
-++UPSTREAM_IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++IMAGE_Z_TAG=6.1.2.1.81c2369.z
-++RELEASE_Z_TAG=6.1.2.1.z
-++RC_PREFIX=6.1.2.1rc
-++RC_REGEX='6.1.2.1rc[0-9]+'
-++QUAY_REGISTRY=quay.io/noirolabs
-++QUAY_NOIRO_REGISTRY=quay.io/noiro
-++DOCKER_REGISTRY=docker.io/noiro
-++CICD_STATUS_REPO=https://github.com/noironetworks/cicd-status.git
-++CICD_STATUS_REPO_DIR=cicd-status
-++export CICD_STATUS_REPO_DIR
-++git rev-parse --abbrev-ref HEAD
-+current_branch=HEAD
-+[[ acc-provision != \a\c\c\-\p\r\o\v\i\s\i\o\n ]]
-+PYPI_REGISTRY=https://test.pypi.org/project/acc-provision/6.1.2.1.dev11787/#files
-+TAG_NAME=6.1.2.1.dev11787
-+IS_RELEASE=false
-+TWINE_UPLOAD=true
-+GIT_REPO=https://github.com/noironetworks/cicd-status.git
-+GIT_LOCAL_DIR=cicd-status
-+GIT_BRANCH=main
-+GIT_EMAIL=test@cisco.com
-+GIT_TOKEN=[secure]
-+GIT_USER=travis-tagger
-+git_clone_repo
-+cd /tmp/
-+git clone https://travis-tagger:[secure]@github.com/noironetworks/cicd-status.git -b main cicd-status
-Cloning into 'cicd-status'...
-+cd /tmp/cicd-status
-+git remote set-url origin https://travis-tagger:[secure]@github.com/noironetworks/cicd-status.git
-+true
-+[[ acc-provision != \a\c\c\-\p\r\o\v\i\s\i\o\n ]]
-+DIR=/tmp/cicd-status/docs/release_artifacts/6.1.2.1/z/acc-provision
-+[[ false == \t\r\u\e ]]
-+[[ 6.1.2.1 =~ 6.1.2.1rc[0-9]+ ]]
-+add_acc_provision_artifacts /tmp/cicd-status/docs/release_artifacts/6.1.2.1/z/acc-provision
-+cd /tmp/cicd-status
-+git pull --rebase origin main
