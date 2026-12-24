@@ -4890,349 +4890,3909 @@ releases:
       tag: 6.1.2.1.dev11787
     container_images:
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 33
-          L: 85
-          M: 158
+          H: 3
+          L: 110
+          M: 85
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
-        severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: 66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:39:33 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.2.1.81c2369.z/images/sha256-689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1?context=explore
-        sha: 689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.2.1.81c2369.z/images/sha256-46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120?context=explore
+        sha: 46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.2.1.81c2369.071026.12067/images/sha256-689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1?context=explore
-        sha: 689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host/6.1.2.1.81c2369.122426.160/images/sha256-46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120?context=explore
+        sha: 46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-host
       quay:
       - link: https://quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
-        sha: 689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1
+        sha: 46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.071026.12067
-        sha: 689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+        sha: 46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-host/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 20
-        L: 88
-        M: 164
-        U: 13
-      severity_link: https://quay.io/repository/noiro/aci-containers-host/manifest/sha256:689b9b130733eb502c57119d1e4964497e6ebcf2363b03c07bfb3b1f010563d1?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 23
+        L: 168
+        M: 242
+        U: 0
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:19.932568Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:19.771119Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:20.085355Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:19.933103Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:20.262084Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:20.085864Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:17:20.280842Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:20.262551Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:17:32.907316Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:20.698205Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:33.916995Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:32.907991Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:17:34.134787Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:33.917601Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:17:34.152962Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:34.135238Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:17:34.172440Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:34.153903Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:17:39.547584Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:34.512181Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:40.065300Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:39.548171Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:17:40.292350Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:40.065975Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:17:40.310174Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:40.292920Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:17:40.328436Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:40.311025Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:17:53.550926Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:40.745294Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:54.052330Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:53.551556Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:17:54.221862Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:54.053144Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:17:54.240052Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:17:54.222439Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:55.389138Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:17:54.241021Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:56.896367Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:17:55.790813Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:57.416804Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:17:56.897090Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:17:57.463428Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:17:57.417556Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:17:57.481616Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:17:57.464055Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:58.008955Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:57.482631Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:59.365544Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:58.363004Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:17:59.759134Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:59.366326Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:17:59.801647Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:59.759994Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:17:59.819751Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:59.802276Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:00.380350Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:17:59.820965Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:02.860486Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:00.734401Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:03.309912Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:02.861297Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:18:03.348678Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:03.310733Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:18:03.368321Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:03.350819Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:03.837855Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:03.369517Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:05.293272Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:04.340383Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:05.818377Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:05.294155Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:18:05.861943Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:05.819594Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:18:05.880443Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:18:05.862847Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:18:06.314355Z'
+        image: aci-containers-host
+        image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+        references:
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:17:34.153514Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:17:40.310613Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:17:54.240574Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:17:57.482175Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: quay.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:17:59.820401Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: docker.io/noiro/aci-containers-host:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:18:03.368962Z'
+        - digest: sha256:46a870676fbcb27dfb28c24fef235dcf81fd1f4d12fd4dd1f3ae616276ebe120
+          image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          reference: quay.io/noirolabs/aci-containers-host:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:18:05.881269Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:17:19.270777Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+            counts:
+              C: 0
+              H: 3
+              L: 110
+              M: 85
+              U: 0
+            digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 3
+                L: 110
+                M: 85
+                U: 0
+              digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T13:16:55.183950Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-host/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:16:55.183950Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+              dockerfile: docker/travis/Dockerfile-host
+              image_id: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T12:58:40.066365Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-host/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 23
+              L: 168
+              M: 242
+              U: 0
+            digest: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 23
+                L: 168
+                M: 242
+                U: 0
+              digest: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+              observed_at: '2026-12-24T13:16:52.083927Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-host/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:16:52.083927Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-host/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+        sbom:
+          digest: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 34
+            L: 169
+            M: 263
+            U: 0
+          digest: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 34
+              L: 169
+              M: 263
+              U: 0
+            digest: sha256:21f4b51a84c6bf1ddfa54b1e721c13b230b2eff4650c988a5534138eb87fba5e
+            observed_at: '2026-12-24T13:17:19.263922Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:17:19.263922Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 65
-          L: 280
-          M: 303
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
-        severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+          H: 5
+          L: 300
+          M: 215
+          U: 1
+        sha: 2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:40:51 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-controller/6.1.2.1.81c2369.z/images/sha256-7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299?context=explore
-        sha: 7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299
+      - link: https://hub.docker.com/layers/noiro/aci-containers-controller/6.1.2.1.81c2369.z/images/sha256-0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15?context=explore
+        sha: 0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-controller/6.1.2.1.81c2369.071026.12067/images/sha256-7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299?context=explore
-        sha: 7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-controller/6.1.2.1.81c2369.122426.160/images/sha256-0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15?context=explore
+        sha: 0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-controller
       quay:
       - link: https://quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
-        sha: 7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299
+        sha: 0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.071026.12067
-        sha: 7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+        sha: 0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-controller/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 22
-        L: 193
-        M: 173
-        U: 13
-      severity_link: https://quay.io/repository/noiro/aci-containers-controller/manifest/sha256:7eb7e311864ce3f6f98733ab5fa2719a6d22aeb72870e13206ee750af9bb7299?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 13
+        L: 302
+        M: 217
+        U: 1
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:28.269163Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:28.109249Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:28.402987Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:28.269607Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:28.564166Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:28.403457Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:18:28.583441Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:28.564784Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:18:40.292852Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:28.941653Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:41.248897Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:40.293561Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:18:41.446322Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:41.249467Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:18:41.464681Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:41.446787Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:18:41.483204Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:41.465520Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:18:44.741637Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:41.913150Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:45.305597Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:44.742235Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:18:45.532389Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:45.306244Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:18:45.550785Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:45.532947Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:18:45.577317Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:45.551866Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:18:57.751107Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:46.014473Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:58.245832Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:57.751677Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:18:58.414819Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:58.246494Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:18:58.433140Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:18:58.415442Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:18:59.176175Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:18:58.434155Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:00.395421Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:18:59.540136Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:00.790878Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:00.396166Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:00.833090Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:00.791614Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:00.850651Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:00.833690Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:01.533078Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:00.851708Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:02.829767Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:01.975928Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:03.522830Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:02.830552Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:03.565849Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:03.523668Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:03.584548Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:03.566553Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:04.167136Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:03.585893Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:06.771977Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:04.550925Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:07.196042Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:06.772789Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:07.233458Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:07.196994Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:07.251099Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:07.234164Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:07.637589Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:07.252294Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:08.786825Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:08.036023Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:09.207576Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:08.787680Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:09.252330Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:09.208528Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:09.270305Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:09.253074Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:19:09.629163Z'
+        image: aci-containers-controller
+        image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+        references:
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:18:41.465168Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:18:45.551292Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:18:58.433698Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:19:00.851223Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: quay.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:19:03.585328Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: docker.io/noiro/aci-containers-controller:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:19:07.251764Z'
+        - digest: sha256:0a4ea86845f3e3cd0db4e070fab6cb15e9599161ca8ca994050da60a75fa6f15
+          image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          reference: quay.io/noirolabs/aci-containers-controller:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:19:09.270985Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:18:27.744205Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+            counts:
+              C: 0
+              H: 5
+              L: 300
+              M: 215
+              U: 1
+            digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 300
+                M: 215
+                U: 1
+              digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T13:18:19.702148Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-controller/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:18:19.702148Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+              dockerfile: docker/travis/Dockerfile-controller
+              image_id: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T12:58:43.854588Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-controller/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 13
+              L: 302
+              M: 217
+              U: 1
+            digest: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 13
+                L: 302
+                M: 217
+                U: 1
+              digest: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+              observed_at: '2026-12-24T13:18:14.199001Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-controller/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:18:14.199001Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-controller/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+        sbom:
+          digest: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 13
+            L: 301
+            M: 231
+            U: 0
+          digest: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 13
+              L: 301
+              M: 231
+              U: 0
+            digest: sha256:7c87bc794e0b65168c3248574c94733b53547bb9c7a45998d41a557dc300a639
+            observed_at: '2026-12-24T13:18:27.735513Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:18:27.735513Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 65
-          L: 280
-          M: 303
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
-        severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+          H: 5
+          L: 300
+          M: 215
+          U: 1
+        sha: 2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
       build-logs: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:41:58 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/cnideploy/6.1.2.1.81c2369.z/images/sha256-88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa?context=explore
-        sha: 88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa
+      - link: https://hub.docker.com/layers/noiro/cnideploy/6.1.2.1.81c2369.z/images/sha256-123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb?context=explore
+        sha: 123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/cnideploy/6.1.2.1.81c2369.071026.12067/images/sha256-88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa?context=explore
-        sha: 88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/cnideploy/6.1.2.1.81c2369.122426.160/images/sha256-123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb?context=explore
+        sha: 123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+        tag: 6.1.2.1.81c2369.122426.160
       name: cnideploy
       quay:
       - link: https://quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
-        sha: 88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa
+        sha: 123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/cnideploy:6.1.2.1.81c2369.071026.12067
-        sha: 88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+        sha: 123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/cnideploy/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 22
-        L: 193
-        M: 173
-        U: 30
-      severity_link: https://quay.io/repository/noiro/cnideploy/manifest/sha256:88a6fa425c5522cf4c867b5b40d4f6412ba3293a896814e64973739083cb6afa?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 27
+        L: 300
+        M: 233
+        U: 1
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:32.779194Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:32.623902Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:32.926710Z'
+          phase: verify-digest
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:32.779667Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:33.086336Z'
+          phase: verify-digest
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:32.927272Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:19:33.106920Z'
+          phase: tag
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:33.086888Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:19:41.742925Z'
+          phase: push
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:33.558556Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:42.425710Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:41.743598Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:42.646140Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:42.426345Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:42.664151Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:42.646607Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:19:42.683070Z'
+          phase: tag
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:42.664930Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:19:45.862114Z'
+          phase: push
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:43.106994Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:46.448113Z'
+          phase: verify-digest
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:45.862657Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:46.686441Z'
+          phase: verify-pull
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:46.448749Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:46.704711Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:46.687023Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:19:46.723359Z'
+          phase: tag
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:46.705709Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:19:55.600287Z'
+          phase: push
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:47.066350Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:56.085245Z'
+          phase: verify-digest
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:55.600887Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:56.240625Z'
+          phase: verify-pull
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:56.085979Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:56.258428Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:19:56.241257Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:57.126427Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:56.259407Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:58.534702Z'
+          phase: push
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:57.583085Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:58.989888Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:58.535430Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:19:59.033912Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:58.990615Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:19:59.052125Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:19:59.034618Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:19:59.564957Z'
+          phase: verify-digest
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:59.053176Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:00.736303Z'
+          phase: push
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:19:59.911850Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:01.185888Z'
+          phase: verify-digest
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:00.737130Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:01.231029Z'
+          phase: verify-pull
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:01.186655Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:01.248750Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:01.231653Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:01.846332Z'
+          phase: verify-digest
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:01.249877Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:04.351189Z'
+          phase: push
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:02.294946Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:04.796442Z'
+          phase: verify-digest
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:04.352090Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:04.838804Z'
+          phase: verify-pull
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:04.797291Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:04.857703Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:04.839569Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:05.409099Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:04.859066Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:06.716391Z'
+          phase: push
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:05.828272Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:07.074655Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:06.717292Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:07.118269Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:07.075783Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:07.136806Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:07.119071Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:20:07.520516Z'
+        image: cnideploy
+        image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+        references:
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:19:42.664578Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:19:46.705246Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:19:56.258990Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:19:59.052681Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: quay.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:01.249359Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: docker.io/noiro/cnideploy:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:04.858492Z'
+        - digest: sha256:123f749f66897eafeada4be2c3722929d4ae1ea9ba31592d392563fffe9730eb
+          image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          reference: quay.io/noirolabs/cnideploy:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:07.137512Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:19:32.161695Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+            counts:
+              C: 0
+              H: 5
+              L: 300
+              M: 215
+              U: 1
+            digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 300
+                M: 215
+                U: 1
+              digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T13:19:23.033599Z'
+              report: release_artifacts/6.1.2.1/z/cnideploy/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:19:23.033599Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+              dockerfile: docker/travis/Dockerfile-cnideploy
+              image_id: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T12:58:43.954407Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/cnideploy/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 27
+              L: 300
+              M: 233
+              U: 1
+            digest: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 27
+                L: 300
+                M: 233
+                U: 1
+              digest: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+              observed_at: '2026-12-24T13:19:17.569075Z'
+              report: release_artifacts/6.1.2.1/z/cnideploy/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:19:17.569075Z'
+            report: release_artifacts/6.1.2.1/z/cnideploy/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+        sbom:
+          digest: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 501
+            L: 355
+            M: 599
+            U: 0
+          digest: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 501
+              L: 355
+              M: 599
+              U: 0
+            digest: sha256:7d54cab208bf32fddd181590a709742f3d5e55984f8d787a2eeb590847a49d07
+            observed_at: '2026-12-24T13:19:32.152021Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:19:32.152021Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 65
-          L: 280
-          M: 303
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
-        severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+          H: 5
+          L: 300
+          M: 215
+          U: 1
+        sha: 2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:42:51 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-operator/6.1.2.1.81c2369.z/images/sha256-cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535?context=explore
-        sha: cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535
+      - link: https://hub.docker.com/layers/noiro/aci-containers-operator/6.1.2.1.81c2369.z/images/sha256-ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550?context=explore
+        sha: ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-operator/6.1.2.1.81c2369.071026.12067/images/sha256-cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535?context=explore
-        sha: cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-operator/6.1.2.1.81c2369.122426.160/images/sha256-ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550?context=explore
+        sha: ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-operator
       quay:
       - link: https://quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
-        sha: cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535
+        sha: ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.071026.12067
-        sha: cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+        sha: ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-operator/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 22
-        L: 193
-        M: 173
-        U: 13
-      severity_link: https://quay.io/repository/noiro/aci-containers-operator/manifest/sha256:cc44d627973027b382d068773b89cb8b4d2bb634803f038fab8af8a344207535?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 11
+        L: 302
+        M: 216
+        U: 1
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:27.241046Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:27.008889Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:27.376534Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:27.241534Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:27.555933Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:27.377037Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:20:27.574966Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:27.556454Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:20:32.861624Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:27.947024Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:33.755502Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:32.862347Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:33.973462Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:33.756109Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:33.991638Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:33.973957Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:20:34.010413Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:33.992508Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:20:37.014207Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:34.482010Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:37.466201Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:37.014743Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:37.772059Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:37.466844Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:37.790330Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:37.772625Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:20:37.809468Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:37.791331Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:20:43.133906Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:38.192464Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:43.590620Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:43.134516Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:43.770013Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:43.591383Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:43.787735Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:20:43.770618Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:45.129214Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:20:43.788758Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:46.432613Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:20:45.527508Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:46.853576Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:20:46.433330Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:46.896616Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:20:46.854365Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:46.914602Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:20:46.897279Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:47.413251Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:46.915647Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:48.717258Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:47.845462Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:49.132652Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:48.718087Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:49.176915Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:49.133448Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:49.195367Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:49.177600Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:49.822508Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:49.196765Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:52.356308Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:50.279169Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:52.778007Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:52.357195Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:52.816828Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:52.778893Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:52.834847Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:52.817550Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:53.230317Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:52.836109Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:54.398519Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:53.577537Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:20:54.832036Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:54.399526Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:20:54.878406Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:54.832915Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:20:54.896732Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:20:54.879211Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:20:55.262791Z'
+        image: aci-containers-operator
+        image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+        references:
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:20:33.992178Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:20:37.790837Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:20:43.788299Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:20:46.915185Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: quay.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:49.196001Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: docker.io/noiro/aci-containers-operator:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:52.835536Z'
+        - digest: sha256:ab6931d97788bdef50d386d09601841a73f4a88a1feb9c2ca9d8690a45146550
+          image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          reference: quay.io/noirolabs/aci-containers-operator:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:20:54.897567Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:20:26.639343Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+            counts:
+              C: 0
+              H: 5
+              L: 300
+              M: 215
+              U: 1
+            digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 300
+                M: 215
+                U: 1
+              digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T13:20:19.410490Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-operator/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:20:19.410490Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+              dockerfile: docker/travis/Dockerfile-operator
+              image_id: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T12:58:44.065000Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-operator/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 11
+              L: 302
+              M: 216
+              U: 1
+            digest: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 11
+                L: 302
+                M: 216
+                U: 1
+              digest: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+              observed_at: '2026-12-24T13:20:13.907991Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-operator/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:20:13.907991Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-operator/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+        sbom:
+          digest: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 13
+            L: 301
+            M: 231
+            U: 0
+          digest: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 13
+              L: 301
+              M: 231
+              U: 0
+            digest: sha256:28e70f453d9904abfc71da1beafa7ae61f622567f244a7e5478d7462ba88e0a0
+            observed_at: '2026-12-24T13:20:26.630804Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:20:26.630804Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 33
-          L: 85
-          M: 158
+          H: 3
+          L: 110
+          M: 85
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
-        severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: 66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
       build-logs: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:43:55 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.2.1.81c2369.z/images/sha256-dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9?context=explore
-        sha: dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9
+      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.2.1.81c2369.z/images/sha256-5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52?context=explore
+        sha: 5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.2.1.81c2369.071026.12067/images/sha256-dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9?context=explore
-        sha: dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/openvswitch/6.1.2.1.81c2369.122426.160/images/sha256-5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52?context=explore
+        sha: 5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+        tag: 6.1.2.1.81c2369.122426.160
       name: openvswitch
       quay:
       - link: https://quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
-        sha: dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9
+        sha: 5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/openvswitch:6.1.2.1.81c2369.071026.12067
-        sha: dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+        sha: 5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/openvswitch/6.1.2.1-sbom.txt
       severity:
       - C: 0
-        H: 23
-        L: 198
-        M: 172
-        U: 3
-      severity_link: https://quay.io/repository/noiro/openvswitch/manifest/sha256:dae85e10f24d30da3aa99cbc65c6eccce18afb9ff7998f7e0ae49d30e3ffabf9?tab=vulnerabilities
-      severity_type: quay
+        H: 5
+        L: 280
+        M: 233
+        U: 0
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:17.079780Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:16.923889Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:17.233306Z'
+          phase: verify-digest
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:17.080280Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:17.398020Z'
+          phase: verify-digest
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:17.233809Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:21:17.417845Z'
+          phase: tag
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:17.398757Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:21:25.293909Z'
+          phase: push
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:17.794374Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:26.056202Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:25.294623Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:26.282992Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:26.056791Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:26.301267Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:26.283466Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:21:26.320928Z'
+          phase: tag
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:26.302160Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:21:30.548613Z'
+          phase: push
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:26.789196Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:30.970135Z'
+          phase: verify-digest
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:30.549153Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:31.193564Z'
+          phase: verify-pull
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:30.970762Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:31.212559Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:31.194157Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:21:31.243520Z'
+          phase: tag
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:31.213790Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:21:38.993830Z'
+          phase: push
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:31.583694Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:39.453532Z'
+          phase: verify-digest
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:38.994404Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:39.619913Z'
+          phase: verify-pull
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:39.454251Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:39.638607Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:21:39.620496Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:40.758477Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:21:39.643594Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:42.057043Z'
+          phase: push
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:21:41.134813Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:42.581835Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:21:42.057825Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:42.627067Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:21:42.582553Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:42.645640Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:21:42.627707Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:43.153953Z'
+          phase: verify-digest
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:42.646803Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:44.503552Z'
+          phase: push
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:43.578606Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:44.944452Z'
+          phase: verify-digest
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:44.504382Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:44.990237Z'
+          phase: verify-pull
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:44.945362Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:45.008669Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:44.990958Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:45.540103Z'
+          phase: verify-digest
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:45.010011Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:48.000080Z'
+          phase: push
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:45.896026Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:48.441501Z'
+          phase: verify-digest
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:48.000943Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:48.485629Z'
+          phase: verify-pull
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:48.442387Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:48.504583Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:48.486356Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:48.926361Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:48.505926Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:50.182808Z'
+          phase: push
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:49.289089Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:21:50.597486Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:50.183661Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:21:50.646794Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:50.598363Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:21:50.666373Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:21:50.647621Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:21:51.015612Z'
+        image: openvswitch
+        image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+        references:
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:21:26.301802Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:21:31.213163Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:21:39.643125Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:21:42.646342Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: quay.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:21:45.009431Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: docker.io/noiro/openvswitch:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:21:48.505343Z'
+        - digest: sha256:5e6c067874aaa9c2ae8c2d7c6ca91dddb72385c5c48a94a90dfc5a156ed0ee52
+          image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          reference: quay.io/noirolabs/openvswitch:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:21:50.667236Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:21:16.546111Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+            counts:
+              C: 0
+              H: 3
+              L: 110
+              M: 85
+              U: 0
+            digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 3
+                L: 110
+                M: 85
+                U: 0
+              digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T13:21:06.284633Z'
+              report: release_artifacts/6.1.2.1/z/openvswitch/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:21:06.284633Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+              dockerfile: docker/travis/Dockerfile-openvswitch
+              image_id: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T12:58:44.163947Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/openvswitch/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 0
+              H: 5
+              L: 280
+              M: 233
+              U: 0
+            digest: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 280
+                M: 233
+                U: 0
+              digest: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+              observed_at: '2026-12-24T13:21:03.103650Z'
+              report: release_artifacts/6.1.2.1/z/openvswitch/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:21:03.103650Z'
+            report: release_artifacts/6.1.2.1/z/openvswitch/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+        sbom:
+          digest: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 10
+            L: 281
+            M: 235
+            U: 0
+          digest: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 10
+              L: 281
+              M: 235
+              U: 0
+            digest: sha256:16e970c15badb32dd133f3f7b7379990a8943a1576bdea2511e38e76f2a3c840
+            observed_at: '2026-12-24T13:21:16.539187Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:21:16.539187Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 65
-          L: 280
-          M: 303
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
-        severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+          H: 5
+          L: 300
+          M: 215
+          U: 1
+        sha: 2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:44:54 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-webhook/6.1.2.1.81c2369.z/images/sha256-e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262?context=explore
-        sha: e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262
+      - link: https://hub.docker.com/layers/noiro/aci-containers-webhook/6.1.2.1.81c2369.z/images/sha256-296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470?context=explore
+        sha: 296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-webhook/6.1.2.1.81c2369.071026.12067/images/sha256-e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262?context=explore
-        sha: e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-webhook/6.1.2.1.81c2369.122426.160/images/sha256-296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470?context=explore
+        sha: 296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-webhook
       quay:
       - link: https://quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
-        sha: e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262
+        sha: 296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.071026.12067
-        sha: e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+        sha: 296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-webhook/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 22
-        L: 193
-        M: 173
-        U: 11
-      severity_link: https://quay.io/repository/noiro/aci-containers-webhook/manifest/sha256:e1f21225c88c260601b4622a734b29869e79120d250ef542abcf2e21358ba262?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 13
+        L: 301
+        M: 217
+        U: 1
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:11.459899Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:11.293292Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:11.603102Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:11.460371Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:11.781038Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:11.603742Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:22:11.802213Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:11.781668Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:22:16.673816Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:12.167123Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:17.248629Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:16.674501Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:17.493866Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:17.249260Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:17.512486Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:17.494342Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:22:17.531692Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:17.513341Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:22:20.471785Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:17.991681Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:20.953442Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:20.472367Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:21.186809Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:20.954143Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:21.205682Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:21.187365Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:22:21.225684Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:21.206771Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:22:26.757526Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:21.611977Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:27.215645Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:26.758129Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:27.381443Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:27.216383Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:27.399548Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:27.382052Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:27.554512Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:22:27.400597Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:28.801757Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:22:27.901390Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:29.272964Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:22:28.802904Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:29.317160Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:22:29.273785Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:29.335502Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:22:29.317805Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:30.301647Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:29.336742Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:31.656888Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:30.771138Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:32.102949Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:31.657678Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:32.149657Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:32.103811Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:32.168005Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:32.150376Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:32.651591Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:32.169222Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:35.120589Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:33.035605Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:35.609364Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:35.121486Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:35.647698Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:35.610222Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:35.666003Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:35.648467Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:35.798082Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:35.667256Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:36.949576Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:36.165403Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:37.404648Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:36.950490Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:22:37.451011Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:37.406193Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:22:37.469598Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:22:37.451883Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:22:37.853281Z'
+        image: aci-containers-webhook
+        image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+        references:
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:22:17.513013Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:22:21.206261Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:22:27.400176Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:22:29.336253Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: quay.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:22:32.168704Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: docker.io/noiro/aci-containers-webhook:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:22:35.666666Z'
+        - digest: sha256:296cc49fd0c0c26c60e4fd6173e6fa55e1d404055e520366e4c7a604fc4dd470
+          image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          reference: quay.io/noirolabs/aci-containers-webhook:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:22:37.470370Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:22:10.796925Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+            counts:
+              C: 0
+              H: 5
+              L: 300
+              M: 215
+              U: 1
+            digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 300
+                M: 215
+                U: 1
+              digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T13:22:03.337237Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-webhook/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:22:03.337237Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+              dockerfile: docker/travis/Dockerfile-webhook
+              image_id: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T12:58:44.263502Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-webhook/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 13
+              L: 301
+              M: 217
+              U: 1
+            digest: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 13
+                L: 301
+                M: 217
+                U: 1
+              digest: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+              observed_at: '2026-12-24T13:21:57.625798Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-webhook/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:21:57.625798Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-webhook/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+        sbom:
+          digest: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 13
+            L: 301
+            M: 231
+            U: 0
+          digest: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 13
+              L: 301
+              M: 231
+              U: 0
+            digest: sha256:eea2a8ed6a737ed7088a289c9360a64d18bc312e1e96ab94cba87f435374f6fc
+            observed_at: '2026-12-24T13:22:10.787548Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:22:10.787548Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 65
-          L: 280
-          M: 303
-          U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
-        severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+          H: 5
+          L: 300
+          M: 215
+          U: 1
+        sha: 2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:45:45 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-certmanager/6.1.2.1.81c2369.z/images/sha256-5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68?context=explore
-        sha: 5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68
+      - link: https://hub.docker.com/layers/noiro/aci-containers-certmanager/6.1.2.1.81c2369.z/images/sha256-0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186?context=explore
+        sha: 0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-certmanager/6.1.2.1.81c2369.071026.12067/images/sha256-5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68?context=explore
-        sha: 5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-certmanager/6.1.2.1.81c2369.122426.160/images/sha256-0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186?context=explore
+        sha: 0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-certmanager
       quay:
       - link: https://quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
-        sha: 5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68
+        sha: 0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.071026.12067
-        sha: 5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+        sha: 0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-certmanager/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 22
-        L: 193
-        M: 173
-        U: 11
-      severity_link: https://quay.io/repository/noiro/aci-containers-certmanager/manifest/sha256:5274efc462b31045f13c58b125f355586fd8e64ab13c7c0bb1e82aad616eeb68?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 13
+        L: 301
+        M: 217
+        U: 1
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:57.842908Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:57.694512Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:58.016292Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:57.843374Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:22:58.176206Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:58.016860Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:22:58.195185Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:58.176695Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:23:04.007693Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:22:58.615523Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:04.812891Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:04.008391Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:05.044194Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:04.813460Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:05.062453Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:05.044657Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:23:05.082370Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:05.063612Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:23:08.303007Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:05.463119Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:08.771660Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:08.303541Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:08.961513Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:08.773110Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:08.979935Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:08.962130Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:23:08.999413Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:08.981006Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:23:14.434324Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:09.339623Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:14.897445Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:14.434925Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:15.069051Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:14.898290Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:15.087302Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:15.069637Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:15.221278Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:23:15.088311Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:16.453123Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:23:15.695450Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:16.836468Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:23:16.453801Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:16.879779Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:23:16.837273Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:16.898193Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:23:16.880429Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:17.955292Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:16.899424Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:19.407979Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:18.302807Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:19.809042Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:19.408821Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:19.854086Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:19.809918Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:19.872369Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:19.854771Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:20.453996Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:19.873538Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:23.019656Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:20.890993Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:23.483359Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:23.020500Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:23.524080Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:23.484229Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:23.542592Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:23.524854Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:23.701561Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:23.543986Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:24.799694Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:24.059819Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:25.300068Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:24.800798Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:25.345576Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:25.301077Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:25.364368Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:23:25.346405Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:23:25.803676Z'
+        image: aci-containers-certmanager
+        image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+        references:
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:23:05.063155Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:23:08.980473Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:23:15.087856Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:23:16.898920Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: quay.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:23:19.873025Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: docker.io/noiro/aci-containers-certmanager:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:23:23.543406Z'
+        - digest: sha256:0d72e505f24da5ed56f51125cee5f54cccd92a7bc1b069a101d52943d9710186
+          image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          reference: quay.io/noirolabs/aci-containers-certmanager:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:23:25.365116Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:22:57.287693Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+            counts:
+              C: 0
+              H: 5
+              L: 300
+              M: 215
+              U: 1
+            digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 300
+                M: 215
+                U: 1
+              digest: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T13:22:49.974743Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-certmanager/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:22:49.974743Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096
+              dockerfile: docker/travis/Dockerfile-certmanager
+              image_id: sha256:7453a9833b57b41570e625a5567696e881e3655536bf16f74fd8224a4f849445
+              observed_at: '2026-12-24T12:58:44.362401Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-certmanager/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 13
+              L: 301
+              M: 217
+              U: 1
+            digest: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 13
+                L: 301
+                M: 217
+                U: 1
+              digest: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+              observed_at: '2026-12-24T13:22:44.353599Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-certmanager/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:22:44.353599Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-certmanager/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+        sbom:
+          digest: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 13
+            L: 301
+            M: 231
+            U: 0
+          digest: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 13
+              L: 301
+              M: 231
+              U: 0
+            digest: sha256:a58b5c617fdf6229d01c9577940208066b463e00c389e6c8fc9cde0e3538a4ea
+            observed_at: '2026-12-24T13:22:57.278120Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:22:57.278120Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 33
-          L: 85
-          M: 158
+          H: 3
+          L: 110
+          M: 85
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
-        severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: 66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
       build-logs: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-buildlog.txt
-      build-time: 2026-07-10 09:46:50 PDT
+      build-time: 2026-12-24 05:24:26 PST
       commit:
-      - link: https://github.com/noironetworks/aci-containers/commit/369c7309f30d10e638c4d299c4450548e731496a
-        sha: 369c7309f30d10e638c4d299c4450548e731496a
-      cve: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/aci-containers/commit/9c49185a6dedb8ccad613a891fcf1b982dc33b36
+        sha: 9c49185a6dedb8ccad613a891fcf1b982dc33b36
+      cve: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.2.1.81c2369.z/images/sha256-7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70?context=explore
-        sha: 7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.2.1.81c2369.z/images/sha256-b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b?context=explore
+        sha: b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.2.1.81c2369.071026.12067/images/sha256-7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70?context=explore
-        sha: 7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://hub.docker.com/layers/noiro/aci-containers-host-ovscni/6.1.2.1.81c2369.122426.160/images/sha256-b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b?context=explore
+        sha: b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+        tag: 6.1.2.1.81c2369.122426.160
       name: aci-containers-host-ovscni
       quay:
       - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
-        sha: 7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70
+        sha: b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.071026.12067
-        sha: 7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70
-        tag: 6.1.2.1.81c2369.071026.12067
+      - link: https://quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+        sha: b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+        tag: 6.1.2.1.81c2369.122426.160
       sbom: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/6.1.2.1-sbom.txt
       severity:
-      - C: 0
-        H: 20
-        L: 88
-        M: 164
-        U: 13
-      severity_link: https://quay.io/repository/noiro/aci-containers-host-ovscni/manifest/sha256:7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70?tab=vulnerabilities
-      severity_type: quay
+      - C: 1
+        H: 23
+        L: 168
+        M: 242
+        U: 0
+      severity_type: grype
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:50.560934Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:50.376703Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:50.719180Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:50.561432Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:50.893951Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:50.719767Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:23:50.915842Z'
+          phase: tag
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:50.894486Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:23:58.176629Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:51.342286Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:23:58.987183Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:58.177364Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:23:59.293751Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:58.987834Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:23:59.312140Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:59.294200Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:23:59.332327Z'
+          phase: tag
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:59.313091Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:24:04.731452Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:23:59.798156Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:05.164843Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:04.732008Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:05.405996Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:05.165466Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:05.424586Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:05.406550Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T13:24:05.444155Z'
+          phase: tag
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:05.425684Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T13:24:12.580173Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:05.839695Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:13.061612Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:12.580923Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:13.218173Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:13.062503Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:13.236971Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          started_at: '2026-12-24T13:24:13.218806Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:13.965068Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:24:13.238111Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:15.300101Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:24:14.405554Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:15.730411Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:24:15.300902Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:15.778247Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:24:15.731184Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:15.796931Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          started_at: '2026-12-24T13:24:15.778948Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:16.523175Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:15.798164Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:18.029622Z'
+          phase: push
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:16.945823Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:20.371526Z'
+          phase: verify-digest
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:18.032125Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:20.414811Z'
+          phase: verify-pull
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:20.372340Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:20.438329Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:20.420132Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:21.001517Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:20.439554Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:23.641385Z'
+          phase: push
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:21.507296Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:24.066414Z'
+          phase: verify-digest
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:23.642406Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:24.108041Z'
+          phase: verify-pull
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:24.067348Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:24.126687Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:24.108807Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:24.588932Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:24.128132Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:26.025960Z'
+          phase: push
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:24.947095Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T13:24:26.373233Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:26.026929Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T13:24:26.419993Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:26.374162Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T13:24:26.438268Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T13:24:26.420783Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T13:24:26.784509Z'
+        image: aci-containers-host-ovscni
+        image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+        references:
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:23:59.312739Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:24:05.425211Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.122426.160
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.160
+          verified_at: '2026-12-24T13:24:13.237603Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T13:24:15.797613Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: quay.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:24:20.439044Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: docker.io/noiro/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:24:24.127520Z'
+        - digest: sha256:b229f5dbb3947ceb3cd8abcdce997795057f5ce6c2e32fcf8de2c7ea4fae965b
+          image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          reference: quay.io/noirolabs/aci-containers-host-ovscni:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T13:24:26.439028Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T13:23:49.953738Z'
+        state: complete
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+            counts:
+              C: 0
+              H: 3
+              L: 110
+              M: 85
+              U: 0
+            digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 3
+                L: 110
+                M: 85
+                U: 0
+              digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T13:23:37.936352Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/scans/51589207299-2/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:23:37.936352Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+              dockerfile: docker/travis/Dockerfile-host
+              image_id: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T12:58:40.164663Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/scans/51589207299-2/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 23
+              L: 168
+              M: 242
+              U: 0
+            digest: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 23
+                L: 168
+                M: 242
+                U: 0
+              digest: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+              observed_at: '2026-12-24T13:23:34.734102Z'
+              report: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/scans/51589207299-2/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T13:23:34.734102Z'
+            report: release_artifacts/6.1.2.1/z/aci-containers-host-ovscni/scans/51589207299-2/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+        sbom:
+          digest: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 34
+            L: 169
+            M: 263
+            U: 0
+          digest: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 34
+              L: 169
+              M: 263
+              U: 0
+            digest: sha256:c951d025f75c5838a1874238758ff45a960d6dc72a161a427961e11a1984cbc9
+            observed_at: '2026-12-24T13:23:49.945950Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T13:23:49.945950Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
     - base-image:
       - cve: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-cve-base.txt
         severity:
@@ -5721,7 +9281,7 @@ releases:
         M: 221
         U: 0
       severity_type: grype
-    last_updated: 2026-12-24 04:27:52 PST
+    last_updated: 2026-12-24 05:24:26 PST
     release_name: 6.1.2.1.z
   - acc_provision: []
     container_images: []
