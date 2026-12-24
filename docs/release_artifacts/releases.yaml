@@ -5234,49 +5234,494 @@ releases:
       severity_link: https://quay.io/repository/noiro/aci-containers-host-ovscni/manifest/sha256:7691508fa588ffd07b0c52832acd23163898c6e1740e484f53daebbd2b7eff70?tab=vulnerabilities
       severity_type: quay
     - base-image:
-      - base_cve_error: ''
-        cve: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-cve-base.txt
+      - cve: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-cve-base.txt
         severity:
         - C: 0
-          H: 41
-          L: 105
-          M: 177
+          H: 3
+          L: 110
+          M: 85
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:b59e3773fec0663dde7a3194eea1f014d38795dd6ff80503752df76fd69993b4?tab=vulnerabilities
-        severity_type: quay
-        sha: b59e3773fec0663dde7a3194eea1f014d38795dd6ff80503752df76fd69993b4
+        sha: 66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
       build-logs: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-buildlog.txt
-      build-time: 2026-06-30 06:00:10 PDT
+      build-time: 2026-12-24 04:27:52 PST
       commit:
-      - link: https://github.com/noironetworks/opflex/commit/3358f14c5e7b80525a863f28114e5c1459cbd5cb
-        sha: 3358f14c5e7b80525a863f28114e5c1459cbd5cb
-      cve: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-quay-cve.txt
-      cve_error: ''
+      - link: https://github.com/noironetworks/opflex/commit/e9bf096e2091cf064bcb73edf486029d6eb626ce
+        sha: e9bf096e2091cf064bcb73edf486029d6eb626ce
+      cve: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-cve.txt
       docker:
-      - link: https://hub.docker.com/layers/noiro/opflex/6.1.2.1.81c2369.z/images/sha256-abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f?context=explore
-        sha: abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f
+      - link: https://hub.docker.com/layers/noiro/opflex/6.1.2.1.81c2369.z/images/sha256-7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837?context=explore
+        sha: 7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
         tag: 6.1.2.1.81c2369.z
-      - link: https://hub.docker.com/layers/noiro/opflex/6.1.2.1.81c2369.063026.5315/images/sha256-abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f?context=explore
-        sha: abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f
-        tag: 6.1.2.1.81c2369.063026.5315
+      - link: https://hub.docker.com/layers/noiro/opflex/6.1.2.1.81c2369.122426.93/images/sha256-7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837?context=explore
+        sha: 7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+        tag: 6.1.2.1.81c2369.122426.93
       name: opflex
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:26:57.409034Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:26:57.187591Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:26:57.594323Z'
+          phase: verify-digest
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:26:57.409545Z'
+          state: absent
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:26:57.907608Z'
+          phase: verify-digest
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:26:57.594810Z'
+          state: absent
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T12:26:57.917713Z'
+          phase: tag
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:26:57.908088Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T12:27:09.654412Z'
+          phase: push
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:26:58.467373Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:10.618685Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:09.658415Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:11.101725Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:10.619281Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:11.112858Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:11.102182Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T12:27:11.122382Z'
+          phase: tag
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:11.113446Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T12:27:19.583551Z'
+          phase: push
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:11.722050Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:20.254655Z'
+          phase: verify-digest
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:19.584035Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:20.676602Z'
+          phase: verify-pull
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:20.255212Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:20.685757Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:20.677134Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-24T12:27:20.695030Z'
+          phase: tag
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:20.686444Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-24T12:27:33.684972Z'
+          phase: push
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:21.321537Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:34.538122Z'
+          phase: verify-digest
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:33.685493Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:34.909150Z'
+          phase: verify-pull
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:34.538741Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:34.918332Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          started_at: '2026-12-24T12:27:34.909679Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:36.216036Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          started_at: '2026-12-24T12:27:34.918918Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:38.348413Z'
+          phase: push
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          started_at: '2026-12-24T12:27:36.819535Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:38.889800Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          started_at: '2026-12-24T12:27:38.349088Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:39.000845Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          started_at: '2026-12-24T12:27:38.890467Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:39.010118Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          started_at: '2026-12-24T12:27:39.001370Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:39.727681Z'
+          phase: verify-digest
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:39.010855Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:41.859152Z'
+          phase: push
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:40.407146Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:42.438648Z'
+          phase: verify-digest
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:41.859859Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:42.569439Z'
+          phase: verify-pull
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:42.441389Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:42.578844Z'
+          phase: verify-image-id
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:42.570013Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:43.490265Z'
+          phase: verify-digest
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:42.579626Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:46.596152Z'
+          phase: push
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:43.985129Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:47.336089Z'
+          phase: verify-digest
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:46.596872Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:47.428655Z'
+          phase: verify-pull
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:47.336879Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:47.438373Z'
+          phase: verify-image-id
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:47.429343Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:48.107735Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:47.439232Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:51.105568Z'
+          phase: push
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:48.636673Z'
+          state: ok
+        - command:
+          - docker
+          - buildx
+          finished_at: '2026-12-24T12:27:51.811005Z'
+          phase: verify-digest
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:51.106354Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-24T12:27:51.922228Z'
+          phase: verify-pull
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:51.811773Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-24T12:27:51.931595Z'
+          phase: verify-image-id
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          started_at: '2026-12-24T12:27:51.922821Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-24T12:27:52.583012Z'
+        image: opflex
+        image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+        references:
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.122426.93
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.122426.93
+          verified_at: '2026-12-24T12:27:11.113214Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          registry: quay
+          tag: 6.1.2.1.81c2369.122426.93
+          verified_at: '2026-12-24T12:27:20.686097Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+          registry: docker
+          tag: 6.1.2.1.81c2369.122426.93
+          verified_at: '2026-12-24T12:27:34.918657Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369
+          verified_at: '2026-12-24T12:27:39.010532Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: quay.io/noiro/opflex:6.1.2.1.81c2369.z
+          registry: quay
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T12:27:42.579278Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: docker.io/noiro/opflex:6.1.2.1.81c2369.z
+          registry: docker
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T12:27:47.438842Z'
+        - digest: sha256:7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+          image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          reference: quay.io/noirolabs/opflex:6.1.2.1.81c2369.z
+          registry: noirolabs
+          tag: 6.1.2.1.81c2369.z
+          verified_at: '2026-12-24T12:27:51.932094Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-24T12:26:56.619823Z'
+        state: complete
       quay:
       - link: https://quay.io/noiro/opflex:6.1.2.1.81c2369.z
-        sha: abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f
+        sha: 7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
         tag: 6.1.2.1.81c2369.z
-      - link: https://quay.io/noiro/opflex:6.1.2.1.81c2369.063026.5315
-        sha: abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f
-        tag: 6.1.2.1.81c2369.063026.5315
+      - link: https://quay.io/noiro/opflex:6.1.2.1.81c2369.122426.93
+        sha: 7e419a2fc8161cdcea5c1c6aa0b237e341c78438e6cf38fb498eedf396af9837
+        tag: 6.1.2.1.81c2369.122426.93
       sbom: release_artifacts/6.1.2.1/z/opflex/6.1.2.1-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+            counts:
+              C: 0
+              H: 3
+              L: 110
+              M: 85
+              U: 0
+            digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 3
+                L: 110
+                M: 85
+                U: 0
+              digest: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T12:26:49.233120Z'
+              report: release_artifacts/6.1.2.1/z/opflex/scans/51581635968-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T12:26:49.233120Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
+              dockerfile: docker/travis/Dockerfile-opflex
+              image_id: sha256:9bcbb5a392e600d99d08515bd1850f4f3a61192498de7a18e245500c02ec69f8
+              observed_at: '2026-12-24T12:07:49.713668Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/6.1.2.1/z/opflex/scans/51581635968-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 0
+              H: 5
+              L: 273
+              M: 221
+              U: 0
+            digest: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 5
+                L: 273
+                M: 221
+                U: 0
+              digest: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+              observed_at: '2026-12-24T12:26:47.603374Z'
+              report: release_artifacts/6.1.2.1/z/opflex/scans/51581635968-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-24T12:26:47.603374Z'
+            report: release_artifacts/6.1.2.1/z/opflex/scans/51581635968-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+        sbom:
+          digest: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 6
+            L: 274
+            M: 222
+            U: 0
+          digest: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 6
+              L: 274
+              M: 222
+              U: 0
+            digest: sha256:ed5fe34b4188fc03834208acb7b4da7bb2e446bc87de301dd0a11f26bde5a8c8
+            observed_at: '2026-12-24T12:26:56.615325Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-24T12:26:56.615325Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
       severity:
       - C: 0
-        H: 21
-        L: 192
-        M: 166
+        H: 5
+        L: 273
+        M: 221
         U: 0
-      severity_link: https://quay.io/repository/noiro/opflex/manifest/sha256:abc7ccbcf26da235663ce10284e58f694c11dc7d64c510c7ba5713be68a5e92f?tab=vulnerabilities
-      severity_type: quay
-    last_updated: 2026-09-03 23:10:17 PDT
+      severity_type: grype
+    last_updated: 2026-12-24 04:27:52 PST
     release_name: 6.1.2.1.z
   - acc_provision: []
     container_images: []
@@ -11430,13 +11875,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 52
-          L: 113
-          M: 233
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-host/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:38:25 PST
       commit:
@@ -11473,13 +11918,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 92
-          L: 325
-          M: 430
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-controller/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:40:22 PST
       commit:
@@ -11516,13 +11961,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 92
-          L: 325
-          M: 430
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/cnideploy/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:42:06 PST
       commit:
@@ -11559,13 +12004,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 92
-          L: 325
-          M: 430
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-operator/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:43:38 PST
       commit:
@@ -11597,13 +12042,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 52
-          L: 113
-          M: 233
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/openvswitch/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:45:16 PST
       commit:
@@ -11640,13 +12085,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 92
-          L: 325
-          M: 430
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-webhook/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:46:47 PST
       commit:
@@ -11683,13 +12128,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 92
-          L: 325
-          M: 430
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: 851946f50ec93d2022ed3ed462ee454796a15b73f51e0bca9445fe3b68e05df1
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-certmanager/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:48:17 PST
       commit:
@@ -11726,13 +12171,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 52
-          L: 113
-          M: 233
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: e8583fe27ca96cb03e2d40c3074ae7e69c9c909ae7302af84491d5672f716089
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/aci-containers-host-ovscni/6.1.1.8-buildlog.txt
       build-time: 2026-12-14 23:50:05 PST
       commit:
@@ -11769,13 +12214,13 @@ releases:
         cve: release_artifacts/6.1.1.8/z/opflex/6.1.1.8-cve-base.txt
         severity:
         - C: 0
-          H: 60
-          L: 133
-          M: 252
+          H: 0
+          L: 0
+          M: 0
           U: 0
-        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:b59e3773fec0663dde7a3194eea1f014d38795dd6ff80503752df76fd69993b4?tab=vulnerabilities
+        severity_link: https://quay.io/repository/noirolabs/ubi9-minimal/manifest/sha256:error?tab=vulnerabilities
         severity_type: quay
-        sha: b59e3773fec0663dde7a3194eea1f014d38795dd6ff80503752df76fd69993b4
+        sha: error
       build-logs: release_artifacts/6.1.1.8/z/opflex/6.1.1.8-buildlog.txt
       build-time: 2026-10-28 22:39:27 PDT
       commit:
